@@ -2911,3 +2911,212 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Cars per Household in Simsbury Center, CT: 2.5% Have No Car](cars-per-household-simsbury-center-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/simsbury-center-ct>
 - [Cars per Household in Skagit County, WA: 3.9% Have No Car](cars-per-household-skagit-county-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/skagit-county-wa>
 - [Cars per Household in Smith County, KS: 3.9% Have No Car](cars-per-household-smith-county-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/smith-county-ks>
+- [Cars per Household in Snowmass Village, CO: 0.0% Have No Car](cars-per-household-snowmass-village-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/snowmass-village-co>
+- [Cars per Household in Somerset County, ME: 5.8% Have No Car](cars-per-household-somerset-county-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/somerset-county-me>
+- [Cars per Household in South Bend, IN: 9.8% Have No Car](cars-per-household-south-bend-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/south-bend-in>
+- [Cars per Household in South Hutchinson, KS: 12.2% Have No Car](cars-per-household-south-hutchinson-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/south-hutchinson-ks>
+- [Cars per Household in South Salt Lake, UT: 6.6% Have No Car](cars-per-household-south-salt-lake-ut.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/south-salt-lake-ut>
+- [Cars per Household in Southpointe, PA: 0.0% Have No Car](cars-per-household-southpointe-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/southpointe-pa>
+- [Cars per Household in Spencer County, IN: 2.7% Have No Car](cars-per-household-spencer-county-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spencer-county-in>
+- [Cars per Household in Spring Hill, KS: 0.7% Have No Car](cars-per-household-spring-hill-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/spring-hill-ks>
+- [Cars per Household in Springfield, VA: 6.9% Have No Car](cars-per-household-springfield-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/springfield-va>
+- [Cars per Household in St. Charles, MO: 4.7% Have No Car](cars-per-household-st-charles-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-charles-mo>
+- [Cars per Household in St. Francois County, MO: 6.6% Have No Car](cars-per-household-st-francois-county-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-francois-county-mo>
+- [Cars per Household in St. Joseph County, IN: 6.7% Have No Car](cars-per-household-st-joseph-county-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-joseph-county-in>
+- [Cars per Household in St. Martin, MS: 9.0% Have No Car](cars-per-household-st-martin-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/st-martin-ms>
+- [Cars per Household in Stafford County, VA: 2.0% Have No Car](cars-per-household-stafford-county-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stafford-county-va>
+- [Cars per Household in Stark County, IL: 2.5% Have No Car](cars-per-household-stark-county-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stark-county-il>
+- [Cars per Household in Steamboat Springs, CO: 1.6% Have No Car](cars-per-household-steamboat-springs-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/steamboat-springs-co>
+- [Cars per Household in Stillwater County, MT: 3.2% Have No Car](cars-per-household-stillwater-county-mt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stillwater-county-mt>
+- [Cars per Household in Stonewall County, TX: 4.7% Have No Car](cars-per-household-stonewall-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stonewall-county-tx>
+- [Cars per Household in Stuttgart, AR: 11.1% Have No Car](cars-per-household-stuttgart-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/stuttgart-ar>
+- [Cars per Household in Sullivan County, NY: 8.6% Have No Car](cars-per-household-sullivan-county-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sullivan-county-ny>
+- [Cars per Household in Summit County, OH: 7.9% Have No Car](cars-per-household-summit-county-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/summit-county-oh>
+- [Cars per Household in Sun City, AZ: 4.9% Have No Car](cars-per-household-sun-city-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sun-city-az>
+- [Cars per Household in Superior, CO: 1.8% Have No Car](cars-per-household-superior-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/superior-co>
+- [Cars per Household in Suwanee, GA: 1.4% Have No Car](cars-per-household-suwanee-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/suwanee-ga>
+- [Cars per Household in Syracuse, UT: 0.9% Have No Car](cars-per-household-syracuse-ut.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/syracuse-ut>
+- [Cars per Household in Tama County, IA: 2.5% Have No Car](cars-per-household-tama-county-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tama-county-ia>
+- [Cars per Household in Tattnall County, GA: 6.3% Have No Car](cars-per-household-tattnall-county-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tattnall-county-ga>
+- [Cars per Household in Taylors, SC: 2.5% Have No Car](cars-per-household-taylors-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/taylors-sc>
+- [Cars per Household in Temelec, CA: 17.7% Have No Car](cars-per-household-temelec-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/temelec-ca>
+- [Cars per Household in Teton County, ID: 1.4% Have No Car](cars-per-household-teton-county-id.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/teton-county-id>
+- [Cars per Household in The Villages, FL: 2.2% Have No Car](cars-per-household-the-villages-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/the-villages-fl>
+- [Cars per Household in Thornton, CO: 3.0% Have No Car](cars-per-household-thornton-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/thornton-co>
+- [Cars per Household in Tiger Point, FL: 0.0% Have No Car](cars-per-household-tiger-point-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tiger-point-fl>
+- [Cars per Household in Tippecanoe County, IN: 9.7% Have No Car](cars-per-household-tippecanoe-county-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tippecanoe-county-in>
+- [Cars per Household in Tolono, IL: 0.0% Have No Car](cars-per-household-tolono-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tolono-il>
+- [Cars per Household in Toombs County, GA: 10.4% Have No Car](cars-per-household-toombs-county-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/toombs-county-ga>
+- [Cars per Household in Transylvania County, NC: 4.6% Have No Car](cars-per-household-transylvania-county-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/transylvania-county-nc>
+- [Cars per Household in Trexlertown, PA: 0.0% Have No Car](cars-per-household-trexlertown-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/trexlertown-pa>
+- [Cars per Household in Troy, MI: 4.6% Have No Car](cars-per-household-troy-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/troy-mi>
+- [Cars per Household in Tucson, AZ: 10.1% Have No Car](cars-per-household-tucson-az.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tucson-az>
+- [Cars per Household in Turner County, SD: 3.9% Have No Car](cars-per-household-turner-county-sd.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/turner-county-sd>
+- [Cars per Household in Tybee Island, GA: 0.7% Have No Car](cars-per-household-tybee-island-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/tybee-island-ga>
+- [Cars per Household in Unicoi County, TN: 4.0% Have No Car](cars-per-household-unicoi-county-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/unicoi-county-tn>
+- [Cars per Household in Union County, MS: 5.4% Have No Car](cars-per-household-union-county-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-county-ms>
+- [Cars per Household in Union Mill, VA: 0.0% Have No Car](cars-per-household-union-mill-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/union-mill-va>
+- [Cars per Household in Upson County, GA: 11.7% Have No Car](cars-per-household-upson-county-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/upson-county-ga>
+- [Cars per Household in Valdosta, GA: 9.5% Have No Car](cars-per-household-valdosta-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valdosta-ga>
+- [Cars per Household in Valley Hill, NC: 0.0% Have No Car](cars-per-household-valley-hill-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/valley-hill-nc>
+- [Cars per Household in Vancleave, MS: 1.2% Have No Car](cars-per-household-vancleave-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vancleave-ms>
+- [Cars per Household in Vermillion, SD: 6.9% Have No Car](cars-per-household-vermillion-sd.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vermillion-sd>
+- [Cars per Household in Victoria County, TX: 6.2% Have No Car](cars-per-household-victoria-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/victoria-county-tx>
+- [Cars per Household in Vinton County, OH: 5.4% Have No Car](cars-per-household-vinton-county-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/vinton-county-oh>
+- [Cars per Household in Wabaunsee County, KS: 2.6% Have No Car](cars-per-household-wabaunsee-county-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wabaunsee-county-ks>
+- [Cars per Household in Wahpeton, ND: 10.1% Have No Car](cars-per-household-wahpeton-nd.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wahpeton-nd>
+- [Cars per Household in Waipio Acres, HI: 1.9% Have No Car](cars-per-household-waipio-acres-hi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waipio-acres-hi>
+- [Cars per Household in Walker County, TX: 8.1% Have No Car](cars-per-household-walker-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walker-county-tx>
+- [Cars per Household in Walterboro, SC: 25.0% Have No Car](cars-per-household-walterboro-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/walterboro-sc>
+- [Cars per Household in Ward County, TX: 6.5% Have No Car](cars-per-household-ward-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ward-county-tx>
+- [Cars per Household in Warren County, NJ: 5.6% Have No Car](cars-per-household-warren-county-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/warren-county-nj>
+- [Cars per Household in Wasatch County, UT: 2.1% Have No Car](cars-per-household-wasatch-county-ut.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wasatch-county-ut>
+- [Cars per Household in Washington County, IL: 2.6% Have No Car](cars-per-household-washington-county-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-county-il>
+- [Cars per Household in Washington County, OH: 5.5% Have No Car](cars-per-household-washington-county-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-county-oh>
+- [Cars per Household in Washington, IA: 6.2% Have No Car](cars-per-household-washington-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/washington-ia>
+- [Cars per Household in Waterbury, CT: 18.7% Have No Car](cars-per-household-waterbury-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waterbury-ct>
+- [Cars per Household in Watonwan County, MN: 7.9% Have No Car](cars-per-household-watonwan-county-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/watonwan-county-mn>
+- [Cars per Household in Waverly, MI: 6.8% Have No Car](cars-per-household-waverly-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waverly-mi>
+- [Cars per Household in Wayne County, MS: 6.0% Have No Car](cars-per-household-wayne-county-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wayne-county-ms>
+- [Cars per Household in Waynesboro, VA: 5.8% Have No Car](cars-per-household-waynesboro-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/waynesboro-va>
+- [Cars per Household in Webster County, NE: 3.3% Have No Car](cars-per-household-webster-county-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/webster-county-ne>
+- [Cars per Household in Wells County, IN: 4.1% Have No Car](cars-per-household-wells-county-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wells-county-in>
+- [Cars per Household in West Belmar, NJ: 0.0% Have No Car](cars-per-household-west-belmar-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-belmar-nj>
+- [Cars per Household in West Feliciana Parish, LA: 5.1% Have No Car](cars-per-household-west-feliciana-parish-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-feliciana-parish-la>
+- [Cars per Household in West Milwaukee, WI: 11.1% Have No Car](cars-per-household-west-milwaukee-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-milwaukee-wi>
+- [Cars per Household in West Union, IA: 11.4% Have No Car](cars-per-household-west-union-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/west-union-ia>
+- [Cars per Household in Westfield, NJ: 3.1% Have No Car](cars-per-household-westfield-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/westfield-nj>
+- [Cars per Household in Weston, WI: 5.6% Have No Car](cars-per-household-weston-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/weston-wi>
+- [Cars per Household in Wheatland, WY: 4.1% Have No Car](cars-per-household-wheatland-wy.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wheatland-wy>
+- [Cars per Household in White Center, WA: 14.7% Have No Car](cars-per-household-white-center-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-center-wa>
+- [Cars per Household in White Rock, NM: 0.5% Have No Car](cars-per-household-white-rock-nm.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/white-rock-nm>
+- [Cars per Household in Whitman County, WA: 7.3% Have No Car](cars-per-household-whitman-county-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/whitman-county-wa>
+- [Cars per Household in Wilder, VT: 6.0% Have No Car](cars-per-household-wilder-vt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilder-vt>
+- [Cars per Household in Willard, MO: 1.4% Have No Car](cars-per-household-willard-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/willard-mo>
+- [Cars per Household in Williamstown, WV: 1.2% Have No Car](cars-per-household-williamstown-wv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/williamstown-wv>
+- [Cars per Household in Wilson County, TX: 3.2% Have No Car](cars-per-household-wilson-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wilson-county-tx>
+- [Cars per Household in Windsor County, VT: 6.1% Have No Car](cars-per-household-windsor-county-vt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/windsor-county-vt>
+- [Cars per Household in Winner, SD: 12.6% Have No Car](cars-per-household-winner-sd.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winner-sd>
+- [Cars per Household in Winterset, IA: 12.5% Have No Car](cars-per-household-winterset-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/winterset-ia>
+- [Cars per Household in Wood County, WI: 5.5% Have No Car](cars-per-household-wood-county-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wood-county-wi>
+- [Cars per Household in Woodlawn CDP (Baltimore County), MD: 8.1% Have No Car](cars-per-household-woodlawn-cdp-baltimore-county-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodlawn-cdp-baltimore-county-md>
+- [Cars per Household in Woodward, OK: 5.7% Have No Car](cars-per-household-woodward-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/woodward-ok>
+- [Cars per Household in Wright County, IA: 4.4% Have No Car](cars-per-household-wright-county-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wright-county-ia>
+- [Cars per Household in Wyoming, MI: 5.9% Have No Car](cars-per-household-wyoming-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/wyoming-mi>
+- [Cars per Household in Yankton, SD: 7.3% Have No Car](cars-per-household-yankton-sd.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yankton-sd>
+- [Cars per Household in Yonkers, NY: 23.7% Have No Car](cars-per-household-yonkers-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/yonkers-ny>
+- [Cars per Household in Youngsville, LA: 4.8% Have No Car](cars-per-household-youngsville-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/youngsville-la>
+- [Cars per Household in Zillah, WA: 0.4% Have No Car](cars-per-household-zillah-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/zillah-wa>
+- [Commute Time in ZIP Code 01545 (Shrewsbury, MA): 14.2% Travel an Hour or More](commute-time-01545.md) — source: <https://www.aptologia.com/us/studies/commute-time/01545>
+- [Commute Time in ZIP Code 01826 (Dracut, MA): 10.4% Travel an Hour or More](commute-time-01826.md) — source: <https://www.aptologia.com/us/studies/commute-time/01826>
+- [Commute Time in ZIP Code 01906 (Saugus, MA): 10.3% Travel an Hour or More](commute-time-01906.md) — source: <https://www.aptologia.com/us/studies/commute-time/01906>
+- [Commute Time in ZIP Code 02121 (Dorchester, MA): 19.3% Travel an Hour or More](commute-time-02121.md) — source: <https://www.aptologia.com/us/studies/commute-time/02121>
+- [Commute Time in ZIP Code 02148 (Malden, MA): 15.0% Travel an Hour or More](commute-time-02148.md) — source: <https://www.aptologia.com/us/studies/commute-time/02148>
+- [Commute Time in ZIP Code 02368 (Randolph, MA): 19.2% Travel an Hour or More](commute-time-02368.md) — source: <https://www.aptologia.com/us/studies/commute-time/02368>
+- [Commute Time in ZIP Code 02806 (Barrington, RI): 10.6% Travel an Hour or More](commute-time-02806.md) — source: <https://www.aptologia.com/us/studies/commute-time/02806>
+- [Commute Time in ZIP Code 02828 (Greenville, RI): 5.3% Travel an Hour or More](commute-time-02828.md) — source: <https://www.aptologia.com/us/studies/commute-time/02828>
+- [Commute Time in ZIP Code 02857 (North Scituate, RI)](commute-time-02857.md) — source: <https://www.aptologia.com/us/studies/commute-time/02857>
+- [Commute Time in ZIP Code 02882 (Narragansett, RI)](commute-time-02882.md) — source: <https://www.aptologia.com/us/studies/commute-time/02882>
+- [Commute Time in ZIP Code 02904 (Providence, RI): 10.2% Travel an Hour or More](commute-time-02904.md) — source: <https://www.aptologia.com/us/studies/commute-time/02904>
+- [Commute Time in ZIP Code 02917 (Smithfield, RI): 9.3% Travel an Hour or More](commute-time-02917.md) — source: <https://www.aptologia.com/us/studies/commute-time/02917>
+- [Commute Time in ZIP Code 03049 (Hollis, NH): 11.4% Travel an Hour or More](commute-time-03049.md) — source: <https://www.aptologia.com/us/studies/commute-time/03049>
+- [Commute Time in ZIP Code 03076 (Pelham, NH): 11.0% Travel an Hour or More](commute-time-03076.md) — source: <https://www.aptologia.com/us/studies/commute-time/03076>
+- [Commute Time in ZIP Code 03229 (Contoocook, NH): 3.5% Travel an Hour or More](commute-time-03229.md) — source: <https://www.aptologia.com/us/studies/commute-time/03229>
+- [Commute Time in ZIP Code 03290 (Nottingham, NH): 6.7% Travel an Hour or More](commute-time-03290.md) — source: <https://www.aptologia.com/us/studies/commute-time/03290>
+- [Commute Time in ZIP Code 03603 (Charlestown, NH): 4.9% Travel an Hour or More](commute-time-03603.md) — source: <https://www.aptologia.com/us/studies/commute-time/03603>
+- [Commute Time in ZIP Code 03841 (Hampstead, NH): 9.2% Travel an Hour or More](commute-time-03841.md) — source: <https://www.aptologia.com/us/studies/commute-time/03841>
+- [Commute Time in ZIP Code 03894 (Wolfeboro, NH): 13.9% Travel an Hour or More](commute-time-03894.md) — source: <https://www.aptologia.com/us/studies/commute-time/03894>
+- [Commute Time in ZIP Code 04027 (Lebanon, ME): 13.2% Travel an Hour or More](commute-time-04027.md) — source: <https://www.aptologia.com/us/studies/commute-time/04027>
+- [Commute Time in ZIP Code 04074 (Scarborough, ME): 3.2% Travel an Hour or More](commute-time-04074.md) — source: <https://www.aptologia.com/us/studies/commute-time/04074>
+- [Commute Time in ZIP Code 04106 (South Portland, ME)](commute-time-04106.md) — source: <https://www.aptologia.com/us/studies/commute-time/04106>
+- [Commute Time in ZIP Code 04281 (South Paris, ME): 4.4% Travel an Hour or More](commute-time-04281.md) — source: <https://www.aptologia.com/us/studies/commute-time/04281>
+- [Commute Time in ZIP Code 04468 (Old Town, ME): 4.5% Travel an Hour or More](commute-time-04468.md) — source: <https://www.aptologia.com/us/studies/commute-time/04468>
+- [Commute Time in ZIP Code 04843 (Camden, ME): 10.8% Travel an Hour or More](commute-time-04843.md) — source: <https://www.aptologia.com/us/studies/commute-time/04843>
+- [Commute Time in ZIP Code 05048 (Hartland, VT): 0.7% Travel an Hour or More](commute-time-05048.md) — source: <https://www.aptologia.com/us/studies/commute-time/05048>
+- [Commute Time in ZIP Code 05255 (Manchester Center, VT)](commute-time-05255.md) — source: <https://www.aptologia.com/us/studies/commute-time/05255>
+- [Commute Time in ZIP Code 05408 (Burlington, VT): 3.4% Travel an Hour or More](commute-time-05408.md) — source: <https://www.aptologia.com/us/studies/commute-time/05408>
+- [Commute Time in ZIP Code 05468 (Milton, VT): 5.9% Travel an Hour or More](commute-time-05468.md) — source: <https://www.aptologia.com/us/studies/commute-time/05468>
+- [Commute Time in ZIP Code 05655 (Hyde Park, VT): 9.7% Travel an Hour or More](commute-time-05655.md) — source: <https://www.aptologia.com/us/studies/commute-time/05655>
+- [Commute Time in ZIP Code 05733 (Brandon, VT): 7.6% Travel an Hour or More](commute-time-05733.md) — source: <https://www.aptologia.com/us/studies/commute-time/05733>
+- [Commute Time in ZIP Code 05843 (Hardwick, VT): 3.6% Travel an Hour or More](commute-time-05843.md) — source: <https://www.aptologia.com/us/studies/commute-time/05843>
+- [Commute Time in ZIP Code 06042 (Manchester, CT): 4.6% Travel an Hour or More](commute-time-06042.md) — source: <https://www.aptologia.com/us/studies/commute-time/06042>
+- [Commute Time in ZIP Code 06108 (East Hartford, CT)](commute-time-06108.md) — source: <https://www.aptologia.com/us/studies/commute-time/06108>
+- [Commute Time in ZIP Code 06410 (Cheshire, CT): 6.8% Travel an Hour or More](commute-time-06410.md) — source: <https://www.aptologia.com/us/studies/commute-time/06410>
+- [Commute Time in ZIP Code 06492 (Wallingford, CT): 6.4% Travel an Hour or More](commute-time-06492.md) — source: <https://www.aptologia.com/us/studies/commute-time/06492>
+- [Commute Time in ZIP Code 06611 (Trumbull, CT): 17.5% Travel an Hour or More](commute-time-06611.md) — source: <https://www.aptologia.com/us/studies/commute-time/06611>
+- [Commute Time in ZIP Code 06820 (Darien, CT): 32.4% Travel an Hour or More](commute-time-06820.md) — source: <https://www.aptologia.com/us/studies/commute-time/06820>
+- [Commute Time in ZIP Code 06905 (Stamford, CT): 10.1% Travel an Hour or More](commute-time-06905.md) — source: <https://www.aptologia.com/us/studies/commute-time/06905>
+- [Commute Time in ZIP Code 07052 (West Orange, NJ): 20.0% Travel an Hour or More](commute-time-07052.md) — source: <https://www.aptologia.com/us/studies/commute-time/07052>
+- [Commute Time in ZIP Code 07111 (Irvington, NJ): 14.8% Travel an Hour or More](commute-time-07111.md) — source: <https://www.aptologia.com/us/studies/commute-time/07111>
+- [Commute Time in ZIP Code 07712 (Asbury Park, NJ): 11.3% Travel an Hour or More](commute-time-07712.md) — source: <https://www.aptologia.com/us/studies/commute-time/07712>
+- [Commute Time in ZIP Code 08054 (Mount Laurel, NJ)](commute-time-08054.md) — source: <https://www.aptologia.com/us/studies/commute-time/08054>
+- [Commute Time in ZIP Code 08610 (Trenton, NJ): 4.7% Travel an Hour or More](commute-time-08610.md) — source: <https://www.aptologia.com/us/studies/commute-time/08610>
+- [Commute Time in ZIP Code 08822 (Flemington, NJ): 12.6% Travel an Hour or More](commute-time-08822.md) — source: <https://www.aptologia.com/us/studies/commute-time/08822>
+- [Commute Time in ZIP Code 10023 (New York, NY): 5.8% Travel an Hour or More](commute-time-10023.md) — source: <https://www.aptologia.com/us/studies/commute-time/10023>
+- [Commute Time in ZIP Code 10452 (Bronx, NY): 31.3% Travel an Hour or More](commute-time-10452.md) — source: <https://www.aptologia.com/us/studies/commute-time/10452>
+- [Commute Time in ZIP Code 10472 (Bronx, NY): 39.7% Travel an Hour or More](commute-time-10472.md) — source: <https://www.aptologia.com/us/studies/commute-time/10472>
+- [Commute Time in ZIP Code 11209 (Brooklyn, NY): 32.0% Travel an Hour or More](commute-time-11209.md) — source: <https://www.aptologia.com/us/studies/commute-time/11209>
+- [Commute Time in ZIP Code 11223 (Brooklyn, NY): 36.0% Travel an Hour or More](commute-time-11223.md) — source: <https://www.aptologia.com/us/studies/commute-time/11223>
+- [Commute Time in ZIP Code 11372 (Jackson Heights, NY)](commute-time-11372.md) — source: <https://www.aptologia.com/us/studies/commute-time/11372>
+- [Commute Time in ZIP Code 11758 (Massapequa, NY): 20.9% Travel an Hour or More](commute-time-11758.md) — source: <https://www.aptologia.com/us/studies/commute-time/11758>
+- [Commute Time in ZIP Code 15642 (Irwin, PA): 9.7% Travel an Hour or More](commute-time-15642.md) — source: <https://www.aptologia.com/us/studies/commute-time/15642>
+- [Commute Time in ZIP Code 17402 (York, PA): 5.6% Travel an Hour or More](commute-time-17402.md) — source: <https://www.aptologia.com/us/studies/commute-time/17402>
+- [Commute Time in ZIP Code 18102 (Allentown, PA): 6.7% Travel an Hour or More](commute-time-18102.md) — source: <https://www.aptologia.com/us/studies/commute-time/18102>
+- [Commute Time in ZIP Code 19082 (Upper Darby, PA): 11.9% Travel an Hour or More](commute-time-19082.md) — source: <https://www.aptologia.com/us/studies/commute-time/19082>
+- [Commute Time in ZIP Code 19135 (Philadelphia, PA)](commute-time-19135.md) — source: <https://www.aptologia.com/us/studies/commute-time/19135>
+- [Commute Time in ZIP Code 19154 (Philadelphia, PA)](commute-time-19154.md) — source: <https://www.aptologia.com/us/studies/commute-time/19154>
+- [Commute Time in ZIP Code 19606 (Reading, PA): 8.3% Travel an Hour or More](commute-time-19606.md) — source: <https://www.aptologia.com/us/studies/commute-time/19606>
+- [Commute Time in ZIP Code 19801 (Wilmington, DE): 7.6% Travel an Hour or More](commute-time-19801.md) — source: <https://www.aptologia.com/us/studies/commute-time/19801>
+- [Commute Time in ZIP Code 19930 (Bethany Beach, DE)](commute-time-19930.md) — source: <https://www.aptologia.com/us/studies/commute-time/19930>
+- [Commute Time in ZIP Code 19951 (Harbeson, DE): 4.3% Travel an Hour or More](commute-time-19951.md) — source: <https://www.aptologia.com/us/studies/commute-time/19951>
+- [Commute Time in ZIP Code 19968 (Milton, DE): 5.3% Travel an Hour or More](commute-time-19968.md) — source: <https://www.aptologia.com/us/studies/commute-time/19968>
+- [Commute Time in ZIP Code 20008 (Washington, DC): 4.7% Travel an Hour or More](commute-time-20008.md) — source: <https://www.aptologia.com/us/studies/commute-time/20008>
+- [Commute Time in ZIP Code 20032 (Washington, DC): 12.5% Travel an Hour or More](commute-time-20032.md) — source: <https://www.aptologia.com/us/studies/commute-time/20032>
+- [Commute Time in ZIP Code 20152 (Chantilly, VA): 16.5% Travel an Hour or More](commute-time-20152.md) — source: <https://www.aptologia.com/us/studies/commute-time/20152>
+- [Commute Time in ZIP Code 20723 (Laurel, MD): 6.4% Travel an Hour or More](commute-time-20723.md) — source: <https://www.aptologia.com/us/studies/commute-time/20723>
+- [Commute Time in ZIP Code 20785 (Hyattsville, MD): 12.0% Travel an Hour or More](commute-time-20785.md) — source: <https://www.aptologia.com/us/studies/commute-time/20785>
+- [Commute Time in ZIP Code 20902 (Silver Spring, MD)](commute-time-20902.md) — source: <https://www.aptologia.com/us/studies/commute-time/20902>
+- [Commute Time in ZIP Code 21075 (Elkridge, MD): 10.3% Travel an Hour or More](commute-time-21075.md) — source: <https://www.aptologia.com/us/studies/commute-time/21075>
+- [Commute Time in ZIP Code 21212 (Baltimore, MD): 9.2% Travel an Hour or More](commute-time-21212.md) — source: <https://www.aptologia.com/us/studies/commute-time/21212>
+- [Commute Time in ZIP Code 21234 (Parkville, MD): 7.1% Travel an Hour or More](commute-time-21234.md) — source: <https://www.aptologia.com/us/studies/commute-time/21234>
+- [Commute Time in ZIP Code 21771 (Mount Airy, MD): 19.1% Travel an Hour or More](commute-time-21771.md) — source: <https://www.aptologia.com/us/studies/commute-time/21771>
+- [Commute Time in ZIP Code 22192 (Woodbridge, VA): 16.1% Travel an Hour or More](commute-time-22192.md) — source: <https://www.aptologia.com/us/studies/commute-time/22192>
+- [Commute Time in ZIP Code 22701 (Culpeper, VA): 24.1% Travel an Hour or More](commute-time-22701.md) — source: <https://www.aptologia.com/us/studies/commute-time/22701>
+- [Commute Time in ZIP Code 23223 (Richmond, VA): 3.3% Travel an Hour or More](commute-time-23223.md) — source: <https://www.aptologia.com/us/studies/commute-time/23223>
+- [Commute Time in ZIP Code 23435 (Suffolk, VA): 4.9% Travel an Hour or More](commute-time-23435.md) — source: <https://www.aptologia.com/us/studies/commute-time/23435>
+- [Commute Time in ZIP Code 23669 (Hampton, VA): 4.8% Travel an Hour or More](commute-time-23669.md) — source: <https://www.aptologia.com/us/studies/commute-time/23669>
+- [Commute Time in ZIP Code 24901 (Lewisburg, WV): 5.4% Travel an Hour or More](commute-time-24901.md) — source: <https://www.aptologia.com/us/studies/commute-time/24901>
+- [Commute Time in ZIP Code 25309 (South Charleston, WV)](commute-time-25309.md) — source: <https://www.aptologia.com/us/studies/commute-time/25309>
+- [Commute Time in ZIP Code 25419 (Falling Waters, WV)](commute-time-25419.md) — source: <https://www.aptologia.com/us/studies/commute-time/25419>
+- [Commute Time in ZIP Code 25550 (Point Pleasant, WV)](commute-time-25550.md) — source: <https://www.aptologia.com/us/studies/commute-time/25550>
+- [Commute Time in ZIP Code 26003 (Wheeling, WV): 6.0% Travel an Hour or More](commute-time-26003.md) — source: <https://www.aptologia.com/us/studies/commute-time/26003>
+- [Commute Time in ZIP Code 26241 (Elkins, WV): 5.1% Travel an Hour or More](commute-time-26241.md) — source: <https://www.aptologia.com/us/studies/commute-time/26241>
+- [Commute Time in ZIP Code 26554 (Fairmont, WV): 5.3% Travel an Hour or More](commute-time-26554.md) — source: <https://www.aptologia.com/us/studies/commute-time/26554>
+- [Commute Time in ZIP Code 27284 (Kernersville, NC): 4.9% Travel an Hour or More](commute-time-27284.md) — source: <https://www.aptologia.com/us/studies/commute-time/27284>
+- [Commute Time in ZIP Code 27519 (Cary, NC): 1.8% Travel an Hour or More](commute-time-27519.md) — source: <https://www.aptologia.com/us/studies/commute-time/27519>
+- [Commute Time in ZIP Code 27613 (Raleigh, NC): 1.0% Travel an Hour or More](commute-time-27613.md) — source: <https://www.aptologia.com/us/studies/commute-time/27613>
+- [Commute Time in ZIP Code 28027 (Concord, NC): 6.0% Travel an Hour or More](commute-time-28027.md) — source: <https://www.aptologia.com/us/studies/commute-time/28027>
+- [Commute Time in ZIP Code 28210 (Charlotte, NC): 2.9% Travel an Hour or More](commute-time-28210.md) — source: <https://www.aptologia.com/us/studies/commute-time/28210>
+- [Commute Time in ZIP Code 28306 (Fayetteville, NC): 4.8% Travel an Hour or More](commute-time-28306.md) — source: <https://www.aptologia.com/us/studies/commute-time/28306>
+- [Commute Time in ZIP Code 28806 (Asheville, NC): 3.4% Travel an Hour or More](commute-time-28806.md) — source: <https://www.aptologia.com/us/studies/commute-time/28806>
+- [Commute Time in ZIP Code 29209 (Columbia, SC): 2.6% Travel an Hour or More](commute-time-29209.md) — source: <https://www.aptologia.com/us/studies/commute-time/29209>
+- [Commute Time in ZIP Code 29412 (Charleston, SC): 4.5% Travel an Hour or More](commute-time-29412.md) — source: <https://www.aptologia.com/us/studies/commute-time/29412>
+- [Commute Time in ZIP Code 29485 (Summerville, SC): 10.1% Travel an Hour or More](commute-time-29485.md) — source: <https://www.aptologia.com/us/studies/commute-time/29485>
+- [Commute Time in ZIP Code 29607 (Greenville, SC): 3.9% Travel an Hour or More](commute-time-29607.md) — source: <https://www.aptologia.com/us/studies/commute-time/29607>
+- [Commute Time in ZIP Code 29651 (Greer, SC): 6.5% Travel an Hour or More](commute-time-29651.md) — source: <https://www.aptologia.com/us/studies/commute-time/29651>
+- [Commute Time in ZIP Code 29732 (Rock Hill, SC): 8.3% Travel an Hour or More](commute-time-29732.md) — source: <https://www.aptologia.com/us/studies/commute-time/29732>
+- [Commute Time in ZIP Code 30019 (Dacula, GA): 15.0% Travel an Hour or More](commute-time-30019.md) — source: <https://www.aptologia.com/us/studies/commute-time/30019>
+- [Commute Time in ZIP Code 30046 (Lawrenceville, GA)](commute-time-30046.md) — source: <https://www.aptologia.com/us/studies/commute-time/30046>
+- [Commute Time in ZIP Code 30083 (Stone Mountain, GA)](commute-time-30083.md) — source: <https://www.aptologia.com/us/studies/commute-time/30083>
+- [Commute Time in ZIP Code 30134 (Douglasville, GA)](commute-time-30134.md) — source: <https://www.aptologia.com/us/studies/commute-time/30134>
+- [Commute Time in ZIP Code 30252 (Mcdonough, GA): 19.1% Travel an Hour or More](commute-time-30252.md) — source: <https://www.aptologia.com/us/studies/commute-time/30252>
+- [Commute Time in ZIP Code 30519 (Buford, GA): 14.1% Travel an Hour or More](commute-time-30519.md) — source: <https://www.aptologia.com/us/studies/commute-time/30519>
+- [Commute Time in ZIP Code 31061 (Milledgeville, GA)](commute-time-31061.md) — source: <https://www.aptologia.com/us/studies/commute-time/31061>
+- [Commute Time in ZIP Code 32225 (Jacksonville, FL): 3.9% Travel an Hour or More](commute-time-32225.md) — source: <https://www.aptologia.com/us/studies/commute-time/32225>
+- [Commute Time in ZIP Code 32771 (Sanford, FL): 6.6% Travel an Hour or More](commute-time-32771.md) — source: <https://www.aptologia.com/us/studies/commute-time/32771>
+- [Commute Time in ZIP Code 33015 (Hialeah, FL): 14.3% Travel an Hour or More](commute-time-33015.md) — source: <https://www.aptologia.com/us/studies/commute-time/33015>
+- [Commute Time in ZIP Code 33125 (Miami, FL): 7.5% Travel an Hour or More](commute-time-33125.md) — source: <https://www.aptologia.com/us/studies/commute-time/33125>
+- [Commute Time in ZIP Code 33312 (Fort Lauderdale, FL)](commute-time-33312.md) — source: <https://www.aptologia.com/us/studies/commute-time/33312>
+- [Commute Time in ZIP Code 33578 (Riverview, FL): 9.2% Travel an Hour or More](commute-time-33578.md) — source: <https://www.aptologia.com/us/studies/commute-time/33578>
+- [Commute Time in ZIP Code 34953 (Port Saint Lucie, FL)](commute-time-34953.md) — source: <https://www.aptologia.com/us/studies/commute-time/34953>
+- [Commute Time in ZIP Code 35160 (Talladega, AL): 8.2% Travel an Hour or More](commute-time-35160.md) — source: <https://www.aptologia.com/us/studies/commute-time/35160>
