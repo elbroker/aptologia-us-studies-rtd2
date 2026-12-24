@@ -2613,3 +2613,301 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Cars per Household in Fayetteville, AR: 4.7% Have No Car](cars-per-household-fayetteville-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/fayetteville-ar>
 - [Cars per Household in Fillmore County, MN: 5.8% Have No Car](cars-per-household-fillmore-county-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/fillmore-county-mn>
 - [Cars per Household in Five Forks, SC: 5.3% Have No Car](cars-per-household-five-forks-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/five-forks-sc>
+- [Cars per Household in Florence, KY: 7.4% Have No Car](cars-per-household-florence-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/florence-ky>
+- [Cars per Household in Floyd County, VA: 5.3% Have No Car](cars-per-household-floyd-county-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/floyd-county-va>
+- [Cars per Household in Forest County, WI: 5.2% Have No Car](cars-per-household-forest-county-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/forest-county-wi>
+- [Cars per Household in Fort Bend County, TX: 3.2% Have No Car](cars-per-household-fort-bend-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/fort-bend-county-tx>
+- [Cars per Household in Fort Madison, IA: 6.5% Have No Car](cars-per-household-fort-madison-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/fort-madison-ia>
+- [Cars per Household in Fort Scott, KS: 2.9% Have No Car](cars-per-household-fort-scott-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/fort-scott-ks>
+- [Cars per Household in Fountain Inn, SC: 2.3% Have No Car](cars-per-household-fountain-inn-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/fountain-inn-sc>
+- [Cars per Household in Franklin County, AL: 7.7% Have No Car](cars-per-household-franklin-county-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/franklin-county-al>
+- [Cars per Household in Franklin County, MO: 3.8% Have No Car](cars-per-household-franklin-county-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/franklin-county-mo>
+- [Cars per Household in Franklin, IN: 4.7% Have No Car](cars-per-household-franklin-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/franklin-in>
+- [Cars per Household in Frederick County, VA: 3.3% Have No Car](cars-per-household-frederick-county-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/frederick-county-va>
+- [Cars per Household in Fremont County, IA: 2.4% Have No Car](cars-per-household-fremont-county-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/fremont-county-ia>
+- [Cars per Household in Frontenac, MO: 1.7% Have No Car](cars-per-household-frontenac-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/frontenac-mo>
+- [Cars per Household in Fulton County, NY: 10.2% Have No Car](cars-per-household-fulton-county-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/fulton-county-ny>
+- [Cars per Household in Gainesville, GA: 14.7% Have No Car](cars-per-household-gainesville-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/gainesville-ga>
+- [Cars per Household in Garden City, KS: 6.7% Have No Car](cars-per-household-garden-city-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/garden-city-ks>
+- [Cars per Household in Garrett County, MD: 7.9% Have No Car](cars-per-household-garrett-county-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/garrett-county-md>
+- [Cars per Household in Gem County, ID: 2.9% Have No Car](cars-per-household-gem-county-id.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/gem-county-id>
+- [Cars per Household in Germantown Hills, IL: 0.0% Have No Car](cars-per-household-germantown-hills-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/germantown-hills-il>
+- [Cars per Household in Gillespie County, TX: 5.5% Have No Car](cars-per-household-gillespie-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/gillespie-county-tx>
+- [Cars per Household in Gladwin County, MI: 7.8% Have No Car](cars-per-household-gladwin-county-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/gladwin-county-mi>
+- [Cars per Household in Glencoe, IL: 0.5% Have No Car](cars-per-household-glencoe-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/glencoe-il>
+- [Cars per Household in Gloucester, MA: 7.5% Have No Car](cars-per-household-gloucester-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/gloucester-ma>
+- [Cars per Household in Golden Valley, MN: 9.2% Have No Car](cars-per-household-golden-valley-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/golden-valley-mn>
+- [Cars per Household in Gooding, ID: 3.4% Have No Car](cars-per-household-gooding-id.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/gooding-id>
+- [Cars per Household in Grady County, GA: 5.3% Have No Car](cars-per-household-grady-county-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/grady-county-ga>
+- [Cars per Household in Grambling, LA: 31.2% Have No Car](cars-per-household-grambling-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/grambling-la>
+- [Cars per Household in Grandview Heights, OH: 0.2% Have No Car](cars-per-household-grandview-heights-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/grandview-heights-oh>
+- [Cars per Household in Granville County, NC: 3.6% Have No Car](cars-per-household-granville-county-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/granville-county-nc>
+- [Cars per Household in Great Falls, MT: 7.1% Have No Car](cars-per-household-great-falls-mt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/great-falls-mt>
+- [Cars per Household in Greenbelt, MD: 14.1% Have No Car](cars-per-household-greenbelt-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/greenbelt-md>
+- [Cars per Household in Greene County, OH: 4.4% Have No Car](cars-per-household-greene-county-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/greene-county-oh>
+- [Cars per Household in Greensburg, PA: 11.4% Have No Car](cars-per-household-greensburg-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/greensburg-pa>
+- [Cars per Household in Greenwood County, KS: 5.6% Have No Car](cars-per-household-greenwood-county-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/greenwood-county-ks>
+- [Cars per Household in Grenada, MS: 10.0% Have No Car](cars-per-household-grenada-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/grenada-ms>
+- [Cars per Household in Grove City, OH: 3.6% Have No Car](cars-per-household-grove-city-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/grove-city-oh>
+- [Cars per Household in Gulf Hills, MS: 2.0% Have No Car](cars-per-household-gulf-hills-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/gulf-hills-ms>
+- [Cars per Household in Habersham County, GA: 4.2% Have No Car](cars-per-household-habersham-county-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/habersham-county-ga>
+- [Cars per Household in Halifax County, NC: 9.1% Have No Car](cars-per-household-halifax-county-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/halifax-county-nc>
+- [Cars per Household in Hamilton County, NE: 1.4% Have No Car](cars-per-household-hamilton-county-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hamilton-county-ne>
+- [Cars per Household in Hampden, ME: 3.2% Have No Car](cars-per-household-hampden-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hampden-me>
+- [Cars per Household in Hancock County, GA: 8.4% Have No Car](cars-per-household-hancock-county-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hancock-county-ga>
+- [Cars per Household in Hanover County, VA: 3.0% Have No Car](cars-per-household-hanover-county-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hanover-county-va>
+- [Cars per Household in Hardin County, IA: 5.3% Have No Car](cars-per-household-hardin-county-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hardin-county-ia>
+- [Cars per Household in Harlan County, NE: 1.1% Have No Car](cars-per-household-harlan-county-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/harlan-county-ne>
+- [Cars per Household in Harris County, TX: 7.1% Have No Car](cars-per-household-harris-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/harris-county-tx>
+- [Cars per Household in Harrison County, TX: 6.8% Have No Car](cars-per-household-harrison-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/harrison-county-tx>
+- [Cars per Household in Hartford, WI: 5.2% Have No Car](cars-per-household-hartford-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hartford-wi>
+- [Cars per Household in Hattiesburg, MS: 9.0% Have No Car](cars-per-household-hattiesburg-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hattiesburg-ms>
+- [Cars per Household in Hayesville, OR: 11.3% Have No Car](cars-per-household-hayesville-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hayesville-or>
+- [Cars per Household in Hazen, ND: 2.6% Have No Car](cars-per-household-hazen-nd.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hazen-nd>
+- [Cars per Household in Helena, AL: 0.4% Have No Car](cars-per-household-helena-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/helena-al>
+- [Cars per Household in Henderson County, NC: 3.5% Have No Car](cars-per-household-henderson-county-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/henderson-county-nc>
+- [Cars per Household in Henry County, GA: 2.4% Have No Car](cars-per-household-henry-county-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/henry-county-ga>
+- [Cars per Household in Hernando County, FL: 4.5% Have No Car](cars-per-household-hernando-county-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hernando-county-fl>
+- [Cars per Household in Hickman County, KY: 5.8% Have No Car](cars-per-household-hickman-county-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hickman-county-ky>
+- [Cars per Household in Highgrove, CA: 0.0% Have No Car](cars-per-household-highgrove-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/highgrove-ca>
+- [Cars per Household in Hillsboro, OR: 6.1% Have No Car](cars-per-household-hillsboro-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hillsboro-or>
+- [Cars per Household in Hinsdale County, CO: 1.6% Have No Car](cars-per-household-hinsdale-county-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hinsdale-county-co>
+- [Cars per Household in Holden Heights, FL: 22.5% Have No Car](cars-per-household-holden-heights-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/holden-heights-fl>
+- [Cars per Household in Holt County, MO: 3.2% Have No Car](cars-per-household-holt-county-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/holt-county-mo>
+- [Cars per Household in Hood River County, OR: 5.8% Have No Car](cars-per-household-hood-river-county-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hood-river-county-or>
+- [Cars per Household in Hopkinsville, KY: 7.3% Have No Car](cars-per-household-hopkinsville-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hopkinsville-ky>
+- [Cars per Household in Houghton County, MI: 6.5% Have No Car](cars-per-household-houghton-county-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/houghton-county-mi>
+- [Cars per Household in Howard County, MD: 3.6% Have No Car](cars-per-household-howard-county-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/howard-county-md>
+- [Cars per Household in Huerfano County, CO: 3.2% Have No Car](cars-per-household-huerfano-county-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/huerfano-county-co>
+- [Cars per Household in Hunterdon County, NJ: 3.3% Have No Car](cars-per-household-hunterdon-county-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/hunterdon-county-nj>
+- [Cars per Household in Huron County, OH: 4.3% Have No Car](cars-per-household-huron-county-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/huron-county-oh>
+- [Cars per Household in Ida County, IA: 4.6% Have No Car](cars-per-household-ida-county-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ida-county-ia>
+- [Cars per Household in India Hook, SC: 1.4% Have No Car](cars-per-household-india-hook-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/india-hook-sc>
+- [Cars per Household in Inver Grove Heights, MN: 4.9% Have No Car](cars-per-household-inver-grove-heights-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/inver-grove-heights-mn>
+- [Cars per Household in Irmo, SC: 7.1% Have No Car](cars-per-household-irmo-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/irmo-sc>
+- [Cars per Household in Isabella County, MI: 7.2% Have No Car](cars-per-household-isabella-county-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/isabella-county-mi>
+- [Cars per Household in Jack County, TX: 11.6% Have No Car](cars-per-household-jack-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/jack-county-tx>
+- [Cars per Household in Jackson County, KY: 9.0% Have No Car](cars-per-household-jackson-county-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/jackson-county-ky>
+- [Cars per Household in Jackson County, WI: 5.8% Have No Car](cars-per-household-jackson-county-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/jackson-county-wi>
+- [Cars per Household in Jacksonville, NC: 6.7% Have No Car](cars-per-household-jacksonville-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/jacksonville-nc>
+- [Cars per Household in Jasper County, MO: 7.0% Have No Car](cars-per-household-jasper-county-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/jasper-county-mo>
+- [Cars per Household in Jefferson County, FL: 11.1% Have No Car](cars-per-household-jefferson-county-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/jefferson-county-fl>
+- [Cars per Household in Jefferson County, NY: 9.7% Have No Car](cars-per-household-jefferson-county-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/jefferson-county-ny>
+- [Cars per Household in Jefferson, LA: 11.2% Have No Car](cars-per-household-jefferson-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/jefferson-la>
+- [Cars per Household in Jersey City, NJ: 40.3% Have No Car](cars-per-household-jersey-city-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/jersey-city-nj>
+- [Cars per Household in Johnson County, GA: 6.8% Have No Car](cars-per-household-johnson-county-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/johnson-county-ga>
+- [Cars per Household in Johnston County, NC: 3.7% Have No Car](cars-per-household-johnston-county-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/johnston-county-nc>
+- [Cars per Household in Jones County, TX: 5.3% Have No Car](cars-per-household-jones-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/jones-county-tx>
+- [Cars per Household in Juniata County, PA: 6.9% Have No Car](cars-per-household-juniata-county-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/juniata-county-pa>
+- [Cars per Household in Kalkaska County, MI: 5.0% Have No Car](cars-per-household-kalkaska-county-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/kalkaska-county-mi>
+- [Cars per Household in Kapaa, HI: 4.6% Have No Car](cars-per-household-kapaa-hi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/kapaa-hi>
+- [Cars per Household in Kearney, NE: 5.0% Have No Car](cars-per-household-kearney-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/kearney-ne>
+- [Cars per Household in Kenai, AK: 3.1% Have No Car](cars-per-household-kenai-ak.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/kenai-ak>
+- [Cars per Household in Kennewick, WA: 8.9% Have No Car](cars-per-household-kennewick-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/kennewick-wa>
+- [Cars per Household in Kenton County, KY: 6.8% Have No Car](cars-per-household-kenton-county-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/kenton-county-ky>
+- [Cars per Household in Kettering, OH: 6.1% Have No Car](cars-per-household-kettering-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/kettering-oh>
+- [Cars per Household in Kimble County, TX: 5.1% Have No Car](cars-per-household-kimble-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/kimble-county-tx>
+- [Cars per Household in Kings County, CA: 5.8% Have No Car](cars-per-household-kings-county-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/kings-county-ca>
+- [Cars per Household in Kiowa County, CO: 3.1% Have No Car](cars-per-household-kiowa-county-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/kiowa-county-co>
+- [Cars per Household in Kittitas County, WA: 4.4% Have No Car](cars-per-household-kittitas-county-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/kittitas-county-wa>
+- [Cars per Household in Knox County, KY: 12.4% Have No Car](cars-per-household-knox-county-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/knox-county-ky>
+- [Cars per Household in Kokomo, IN: 9.6% Have No Car](cars-per-household-kokomo-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/kokomo-in>
+- [Cars per Household in La Crosse, WI: 9.8% Have No Car](cars-per-household-la-crosse-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/la-crosse-wi>
+- [Cars per Household in Labette County, KS: 5.3% Have No Car](cars-per-household-labette-county-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/labette-county-ks>
+- [Cars per Household in Lafayette County, MO: 3.3% Have No Car](cars-per-household-lafayette-county-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lafayette-county-mo>
+- [Cars per Household in Lake Arrowhead, ME: 2.2% Have No Car](cars-per-household-lake-arrowhead-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lake-arrowhead-me>
+- [Cars per Household in Lake County, OH: 5.1% Have No Car](cars-per-household-lake-county-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lake-county-oh>
+- [Cars per Household in Lake Shore, WA: 0.2% Have No Car](cars-per-household-lake-shore-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lake-shore-wa>
+- [Cars per Household in Lakeshore, LA: 0.0% Have No Car](cars-per-household-lakeshore-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lakeshore-la>
+- [Cars per Household in Lamar County, GA: 4.3% Have No Car](cars-per-household-lamar-county-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lamar-county-ga>
+- [Cars per Household in Lancaster County, SC: 3.4% Have No Car](cars-per-household-lancaster-county-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lancaster-county-sc>
+- [Cars per Household in Lansdale, PA: 7.4% Have No Car](cars-per-household-lansdale-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lansdale-pa>
+- [Cars per Household in Larned, KS: 10.4% Have No Car](cars-per-household-larned-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/larned-ks>
+- [Cars per Household in Latimer County, OK: 3.7% Have No Car](cars-per-household-latimer-county-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/latimer-county-ok>
+- [Cars per Household in Laurens County, GA: 6.3% Have No Car](cars-per-household-laurens-county-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/laurens-county-ga>
+- [Cars per Household in Lawrence County, PA: 8.0% Have No Car](cars-per-household-lawrence-county-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lawrence-county-pa>
+- [Cars per Household in Layton, UT: 3.0% Have No Car](cars-per-household-layton-ut.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/layton-ut>
+- [Cars per Household in Leavenworth, KS: 7.6% Have No Car](cars-per-household-leavenworth-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/leavenworth-ks>
+- [Cars per Household in Lee County, AL: 4.8% Have No Car](cars-per-household-lee-county-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lee-county-al>
+- [Cars per Household in Leelanau County, MI: 2.8% Have No Car](cars-per-household-leelanau-county-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/leelanau-county-mi>
+- [Cars per Household in Lenawee County, MI: 5.4% Have No Car](cars-per-household-lenawee-county-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lenawee-county-mi>
+- [Cars per Household in Levittown, NY: 3.3% Have No Car](cars-per-household-levittown-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/levittown-ny>
+- [Cars per Household in Lewisburg, TN: 4.4% Have No Car](cars-per-household-lewisburg-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lewisburg-tn>
+- [Cars per Household in Lexington, SC: 7.6% Have No Car](cars-per-household-lexington-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lexington-sc>
+- [Cars per Household in Lima, OH: 13.5% Have No Car](cars-per-household-lima-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lima-oh>
+- [Cars per Household in Lincoln County, MO: 4.5% Have No Car](cars-per-household-lincoln-county-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lincoln-county-mo>
+- [Cars per Household in Lincoln County, WI: 4.7% Have No Car](cars-per-household-lincoln-county-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lincoln-county-wi>
+- [Cars per Household in Lindon, UT: 3.0% Have No Car](cars-per-household-lindon-ut.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lindon-ut>
+- [Cars per Household in Lithonia, GA: 27.3% Have No Car](cars-per-household-lithonia-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lithonia-ga>
+- [Cars per Household in Livingston County, MI: 3.2% Have No Car](cars-per-household-livingston-county-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/livingston-county-mi>
+- [Cars per Household in Logan County, AR: 4.4% Have No Car](cars-per-household-logan-county-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/logan-county-ar>
+- [Cars per Household in Lolo, MT: 3.0% Have No Car](cars-per-household-lolo-mt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lolo-mt>
+- [Cars per Household in Long Lake, IL: 0.0% Have No Car](cars-per-household-long-lake-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/long-lake-il>
+- [Cars per Household in Los Angeles, CA: 11.9% Have No Car](cars-per-household-los-angeles-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/los-angeles-ca>
+- [Cars per Household in Louisburg, NC: 31.5% Have No Car](cars-per-household-louisburg-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/louisburg-nc>
+- [Cars per Household in Lowndes County, AL: 8.8% Have No Car](cars-per-household-lowndes-county-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lowndes-county-al>
+- [Cars per Household in Lumpkin County, GA: 2.3% Have No Car](cars-per-household-lumpkin-county-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lumpkin-county-ga>
+- [Cars per Household in Lynnwood, WA: 11.2% Have No Car](cars-per-household-lynnwood-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/lynnwood-wa>
+- [Cars per Household in Macon County, AL: 9.5% Have No Car](cars-per-household-macon-county-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/macon-county-al>
+- [Cars per Household in Madison County, AR: 3.9% Have No Car](cars-per-household-madison-county-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/madison-county-ar>
+- [Cars per Household in Madison County, NE: 6.9% Have No Car](cars-per-household-madison-county-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/madison-county-ne>
+- [Cars per Household in Madison, WV: 11.1% Have No Car](cars-per-household-madison-wv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/madison-wv>
+- [Cars per Household in Major County, OK: 2.8% Have No Car](cars-per-household-major-county-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/major-county-ok>
+- [Cars per Household in Manassas Park city, VA: 5.3% Have No Car](cars-per-household-manassas-park-city-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/manassas-park-city-va>
+- [Cars per Household in Manitowoc County, WI: 5.3% Have No Car](cars-per-household-manitowoc-county-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/manitowoc-county-wi>
+- [Cars per Household in Maplewood, MN: 8.3% Have No Car](cars-per-household-maplewood-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/maplewood-mn>
+- [Cars per Household in Marinette County, WI: 3.9% Have No Car](cars-per-household-marinette-county-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/marinette-county-wi>
+- [Cars per Household in Marion County, MS: 5.5% Have No Car](cars-per-household-marion-county-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/marion-county-ms>
+- [Cars per Household in Marlboro County, SC: 15.5% Have No Car](cars-per-household-marlboro-county-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/marlboro-county-sc>
+- [Cars per Household in Marshall County, KS: 4.5% Have No Car](cars-per-household-marshall-county-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/marshall-county-ks>
+- [Cars per Household in Martin County, KY: 8.7% Have No Car](cars-per-household-martin-county-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/martin-county-ky>
+- [Cars per Household in Mascot, TN: 0.0% Have No Car](cars-per-household-mascot-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/mascot-tn>
+- [Cars per Household in Massillon, OH: 6.9% Have No Car](cars-per-household-massillon-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/massillon-oh>
+- [Cars per Household in Mayes County, OK: 4.5% Have No Car](cars-per-household-mayes-county-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/mayes-county-ok>
+- [Cars per Household in McCordsville, IN: 1.4% Have No Car](cars-per-household-mccordsville-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/mccordsville-in>
+- [Cars per Household in McGehee, AR: 17.4% Have No Car](cars-per-household-mcgehee-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/mcgehee-ar>
+- [Cars per Household in McKinney, TX: 3.4% Have No Car](cars-per-household-mckinney-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/mckinney-tx>
+- [Cars per Household in McNairy County, TN: 4.6% Have No Car](cars-per-household-mcnairy-county-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/mcnairy-county-tn>
+- [Cars per Household in Meadow Vista, CA: 0.0% Have No Car](cars-per-household-meadow-vista-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/meadow-vista-ca>
+- [Cars per Household in Medina County, OH: 4.0% Have No Car](cars-per-household-medina-county-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/medina-county-oh>
+- [Cars per Household in Memphis, TN: 10.3% Have No Car](cars-per-household-memphis-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/memphis-tn>
+- [Cars per Household in Merced County, CA: 7.3% Have No Car](cars-per-household-merced-county-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/merced-county-ca>
+- [Cars per Household in Meridian, CO: 16.5% Have No Car](cars-per-household-meridian-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/meridian-co>
+- [Cars per Household in Mesa County, CO: 6.0% Have No Car](cars-per-household-mesa-county-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/mesa-county-co>
+- [Cars per Household in Miami Gardens, FL: 7.8% Have No Car](cars-per-household-miami-gardens-fl.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/miami-gardens-fl>
+- [Cars per Household in Middletown, CT: 10.7% Have No Car](cars-per-household-middletown-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/middletown-ct>
+- [Cars per Household in Milaca, MN: 17.8% Have No Car](cars-per-household-milaca-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/milaca-mn>
+- [Cars per Household in Mill Creek East, WA: 2.7% Have No Car](cars-per-household-mill-creek-east-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/mill-creek-east-wa>
+- [Cars per Household in Mills, WY: 2.8% Have No Car](cars-per-household-mills-wy.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/mills-wy>
+- [Cars per Household in Milwaukie, OR: 3.5% Have No Car](cars-per-household-milwaukie-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/milwaukie-or>
+- [Cars per Household in Minidoka County, ID: 5.6% Have No Car](cars-per-household-minidoka-county-id.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/minidoka-county-id>
+- [Cars per Household in Mission Hills, KS: 0.7% Have No Car](cars-per-household-mission-hills-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/mission-hills-ks>
+- [Cars per Household in Mitchell County, TX: 3.0% Have No Car](cars-per-household-mitchell-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/mitchell-county-tx>
+- [Cars per Household in Moncks Corner, SC: 2.8% Have No Car](cars-per-household-moncks-corner-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/moncks-corner-sc>
+- [Cars per Household in Monroe County, IL: 4.0% Have No Car](cars-per-household-monroe-county-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/monroe-county-il>
+- [Cars per Household in Monroe, LA: 15.6% Have No Car](cars-per-household-monroe-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/monroe-la>
+- [Cars per Household in Monterey County, CA: 4.7% Have No Car](cars-per-household-monterey-county-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/monterey-county-ca>
+- [Cars per Household in Montgomery County, MO: 3.5% Have No Car](cars-per-household-montgomery-county-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/montgomery-county-mo>
+- [Cars per Household in Monticello, LA: 1.8% Have No Car](cars-per-household-monticello-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/monticello-la>
+- [Cars per Household in Moore, OK: 3.5% Have No Car](cars-per-household-moore-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/moore-ok>
+- [Cars per Household in Morgan County, KY: 5.6% Have No Car](cars-per-household-morgan-county-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/morgan-county-ky>
+- [Cars per Household in Morris County, TX: 4.9% Have No Car](cars-per-household-morris-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/morris-county-tx>
+- [Cars per Household in Moss Bluff, LA: 1.0% Have No Car](cars-per-household-moss-bluff-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/moss-bluff-la>
+- [Cars per Household in Mount Pleasant, MI: 12.8% Have No Car](cars-per-household-mount-pleasant-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/mount-pleasant-mi>
+- [Cars per Household in Mountain Park, GA: 1.1% Have No Car](cars-per-household-mountain-park-ga-1353186.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/mountain-park-ga-1353186>
+- [Cars per Household in Mundelein, IL: 1.7% Have No Car](cars-per-household-mundelein-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/mundelein-il>
+- [Cars per Household in Muscatine, IA: 4.8% Have No Car](cars-per-household-muscatine-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/muscatine-ia>
+- [Cars per Household in Myrtle Beach, SC: 8.9% Have No Car](cars-per-household-myrtle-beach-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/myrtle-beach-sc>
+- [Cars per Household in Nashua, NH: 7.9% Have No Car](cars-per-household-nashua-nh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/nashua-nh>
+- [Cars per Household in Nebraska City, NE: 3.3% Have No Car](cars-per-household-nebraska-city-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/nebraska-city-ne>
+- [Cars per Household in Nevada County, AR: 2.3% Have No Car](cars-per-household-nevada-county-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/nevada-county-ar>
+- [Cars per Household in New Brighton, MN: 4.9% Have No Car](cars-per-household-new-brighton-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/new-brighton-mn>
+- [Cars per Household in New Haven, CT: 26.9% Have No Car](cars-per-household-new-haven-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/new-haven-ct>
+- [Cars per Household in New Paltz, NY: 24.7% Have No Car](cars-per-household-new-paltz-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/new-paltz-ny>
+- [Cars per Household in Newberry County, SC: 6.7% Have No Car](cars-per-household-newberry-county-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/newberry-county-sc>
+- [Cars per Household in Newport, KY: 14.9% Have No Car](cars-per-household-newport-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/newport-ky>
+- [Cars per Household in Newton County, TX: 6.9% Have No Car](cars-per-household-newton-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/newton-county-tx>
+- [Cars per Household in Nichols Hills, OK: 0.8% Have No Car](cars-per-household-nichols-hills-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/nichols-hills-ok>
+- [Cars per Household in Noblesville, IN: 2.0% Have No Car](cars-per-household-noblesville-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/noblesville-in>
+- [Cars per Household in Norman County, MN: 5.1% Have No Car](cars-per-household-norman-county-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/norman-county-mn>
+- [Cars per Household in North Eastham, MA: 0.6% Have No Car](cars-per-household-north-eastham-ma.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/north-eastham-ma>
+- [Cars per Household in North Myrtle Beach, SC: 5.1% Have No Car](cars-per-household-north-myrtle-beach-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/north-myrtle-beach-sc>
+- [Cars per Household in North Royalton, OH: 4.9% Have No Car](cars-per-household-north-royalton-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/north-royalton-oh>
+- [Cars per Household in Northampton County, VA: 9.5% Have No Car](cars-per-household-northampton-county-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/northampton-county-va>
+- [Cars per Household in Northumberland County, PA: 9.2% Have No Car](cars-per-household-northumberland-county-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/northumberland-county-pa>
+- [Cars per Household in Norwich, CT: 11.5% Have No Car](cars-per-household-norwich-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/norwich-ct>
+- [Cars per Household in Oak Grove, KY: 4.7% Have No Car](cars-per-household-oak-grove-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/oak-grove-ky>
+- [Cars per Household in Oak Ridge, TN: 5.1% Have No Car](cars-per-household-oak-ridge-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/oak-ridge-tn>
+- [Cars per Household in Oatfield, OR: 5.2% Have No Car](cars-per-household-oatfield-or.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/oatfield-or>
+- [Cars per Household in Ochiltree County, TX: 5.3% Have No Car](cars-per-household-ochiltree-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ochiltree-county-tx>
+- [Cars per Household in Ogden, UT: 8.9% Have No Car](cars-per-household-ogden-ut.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ogden-ut>
+- [Cars per Household in Okemos, MI: 6.9% Have No Car](cars-per-household-okemos-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/okemos-mi>
+- [Cars per Household in Old Orchard Beach, ME: 3.6% Have No Car](cars-per-household-old-orchard-beach-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/old-orchard-beach-me>
+- [Cars per Household in Oneida County, ID: 1.2% Have No Car](cars-per-household-oneida-county-id.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/oneida-county-id>
+- [Cars per Household in Opelika, AL: 8.4% Have No Car](cars-per-household-opelika-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/opelika-al>
+- [Cars per Household in Orange County, VT: 3.9% Have No Car](cars-per-household-orange-county-vt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/orange-county-vt>
+- [Cars per Household in Orleans County, VT: 6.4% Have No Car](cars-per-household-orleans-county-vt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/orleans-county-vt>
+- [Cars per Household in Osceola County, MI: 7.0% Have No Car](cars-per-household-osceola-county-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/osceola-county-mi>
+- [Cars per Household in Othello, WA: 11.1% Have No Car](cars-per-household-othello-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/othello-wa>
+- [Cars per Household in Ouachita County, AR: 9.8% Have No Car](cars-per-household-ouachita-county-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ouachita-county-ar>
+- [Cars per Household in Owings Mills, MD: 6.7% Have No Car](cars-per-household-owings-mills-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/owings-mills-md>
+- [Cars per Household in Paducah, KY: 10.4% Have No Car](cars-per-household-paducah-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/paducah-ky>
+- [Cars per Household in Palmer, AK: 8.0% Have No Car](cars-per-household-palmer-ak.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/palmer-ak>
+- [Cars per Household in Paradise, NV: 14.6% Have No Car](cars-per-household-paradise-nv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/paradise-nv>
+- [Cars per Household in Parker, CO: 1.7% Have No Car](cars-per-household-parker-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/parker-co>
+- [Cars per Household in Pasadena, CA: 9.4% Have No Car](cars-per-household-pasadena-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/pasadena-ca>
+- [Cars per Household in Patrick County, VA: 4.9% Have No Car](cars-per-household-patrick-county-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/patrick-county-va>
+- [Cars per Household in Payson, UT: 3.2% Have No Car](cars-per-household-payson-ut.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/payson-ut>
+- [Cars per Household in Pelham, AL: 1.5% Have No Car](cars-per-household-pelham-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/pelham-al>
+- [Cars per Household in Pennington County, MN: 5.7% Have No Car](cars-per-household-pennington-county-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/pennington-county-mn>
+- [Cars per Household in Perquimans County, NC: 5.8% Have No Car](cars-per-household-perquimans-county-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/perquimans-county-nc>
+- [Cars per Household in Perry Hall, MD: 3.3% Have No Car](cars-per-household-perry-hall-md.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/perry-hall-md>
+- [Cars per Household in Petersburg, IL: 17.5% Have No Car](cars-per-household-petersburg-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/petersburg-il>
+- [Cars per Household in Philadelphia, PA: 27.9% Have No Car](cars-per-household-philadelphia-pa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/philadelphia-pa>
+- [Cars per Household in Pickens County, GA: 2.8% Have No Car](cars-per-household-pickens-county-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/pickens-county-ga>
+- [Cars per Household in Pike County, GA: 2.6% Have No Car](cars-per-household-pike-county-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/pike-county-ga>
+- [Cars per Household in Pikeville, KY: 14.4% Have No Car](cars-per-household-pikeville-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/pikeville-ky>
+- [Cars per Household in Pine Ridge, SC: 1.5% Have No Car](cars-per-household-pine-ridge-sc-4556950.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/pine-ridge-sc-4556950>
+- [Cars per Household in Pittsburg County, OK: 7.1% Have No Car](cars-per-household-pittsburg-county-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/pittsburg-county-ok>
+- [Cars per Household in Plainfield, NJ: 12.7% Have No Car](cars-per-household-plainfield-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/plainfield-nj>
+- [Cars per Household in Pleasant Prairie, WI: 4.5% Have No Car](cars-per-household-pleasant-prairie-wi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/pleasant-prairie-wi>
+- [Cars per Household in Plymouth, NH: 16.1% Have No Car](cars-per-household-plymouth-nh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/plymouth-nh>
+- [Cars per Household in Polk County, IA: 5.8% Have No Car](cars-per-household-polk-county-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/polk-county-ia>
+- [Cars per Household in Ponca City, OK: 7.4% Have No Car](cars-per-household-ponca-city-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ponca-city-ok>
+- [Cars per Household in Port Chester, NY: 13.7% Have No Car](cars-per-household-port-chester-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/port-chester-ny>
+- [Cars per Household in Portland, ME: 15.4% Have No Car](cars-per-household-portland-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/portland-me>
+- [Cars per Household in Pottawatomie County, OK: 4.3% Have No Car](cars-per-household-pottawatomie-county-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/pottawatomie-county-ok>
+- [Cars per Household in Powell, TN: 4.6% Have No Car](cars-per-household-powell-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/powell-tn>
+- [Cars per Household in Pratt, KS: 6.6% Have No Car](cars-per-household-pratt-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/pratt-ks>
+- [Cars per Household in Prichard, AL: 9.8% Have No Car](cars-per-household-prichard-al.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/prichard-al>
+- [Cars per Household in Providence, KY: 1.2% Have No Car](cars-per-household-providence-ky.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/providence-ky>
+- [Cars per Household in Pulaski County, IL: 7.4% Have No Car](cars-per-household-pulaski-county-il.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/pulaski-county-il>
+- [Cars per Household in Putnam County, IN: 3.5% Have No Car](cars-per-household-putnam-county-in.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/putnam-county-in>
+- [Cars per Household in Queens County, NY: 37.4% Have No Car](cars-per-household-queens-county-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/queens-county-ny>
+- [Cars per Household in Radford city, VA: 2.3% Have No Car](cars-per-household-radford-city-va.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/radford-city-va>
+- [Cars per Household in Ramtown, NJ: 0.3% Have No Car](cars-per-household-ramtown-nj.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ramtown-nj>
+- [Cars per Household in Randolph County, NC: 3.7% Have No Car](cars-per-household-randolph-county-nc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/randolph-county-nc>
+- [Cars per Household in Raton, NM: 11.5% Have No Car](cars-per-household-raton-nm.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/raton-nm>
+- [Cars per Household in Reagan County, TX: 1.9% Have No Car](cars-per-household-reagan-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/reagan-county-tx>
+- [Cars per Household in Red Willow County, NE: 9.3% Have No Car](cars-per-household-red-willow-county-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/red-willow-county-ne>
+- [Cars per Household in Reno, NV: 8.4% Have No Car](cars-per-household-reno-nv.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/reno-nv>
+- [Cars per Household in Rhea County, TN: 7.0% Have No Car](cars-per-household-rhea-county-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/rhea-county-tn>
+- [Cars per Household in Richland County, MT: 5.1% Have No Car](cars-per-household-richland-county-mt.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/richland-county-mt>
+- [Cars per Household in Richmond County, NY: 15.9% Have No Car](cars-per-household-richmond-county-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/richmond-county-ny>
+- [Cars per Household in Ringgold County, IA: 6.0% Have No Car](cars-per-household-ringgold-county-ia.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ringgold-county-ia>
+- [Cars per Household in Rising Sun-Lebanon, DE: 3.0% Have No Car](cars-per-household-rising-sun-lebanon-de.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/rising-sun-lebanon-de>
+- [Cars per Household in Riverview, DE: 0.0% Have No Car](cars-per-household-riverview-de.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/riverview-de>
+- [Cars per Household in Robertson County, TN: 3.3% Have No Car](cars-per-household-robertson-county-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/robertson-county-tn>
+- [Cars per Household in Rock Hill, SC: 6.9% Have No Car](cars-per-household-rock-hill-sc.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/rock-hill-sc>
+- [Cars per Household in Rockland, ME: 11.8% Have No Car](cars-per-household-rockland-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/rockland-me>
+- [Cars per Household in Rogers, AR: 3.3% Have No Car](cars-per-household-rogers-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/rogers-ar>
+- [Cars per Household in Roosevelt County, NM: 7.4% Have No Car](cars-per-household-roosevelt-county-nm.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/roosevelt-county-nm>
+- [Cars per Household in Roswell, GA: 3.5% Have No Car](cars-per-household-roswell-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/roswell-ga>
+- [Cars per Household in Rumford, ME: 16.1% Have No Car](cars-per-household-rumford-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/rumford-me>
+- [Cars per Household in Ruston, LA: 11.3% Have No Car](cars-per-household-ruston-la.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/ruston-la>
+- [Cars per Household in Sagadahoc County, ME: 5.1% Have No Car](cars-per-household-sagadahoc-county-me.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sagadahoc-county-me>
+- [Cars per Household in Salinas, CA: 5.2% Have No Car](cars-per-household-salinas-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/salinas-ca>
+- [Cars per Household in Saltillo, MS: 1.3% Have No Car](cars-per-household-saltillo-ms.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/saltillo-ms>
+- [Cars per Household in San Diego, CA: 6.6% Have No Car](cars-per-household-san-diego-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/san-diego-ca>
+- [Cars per Household in San Luis Obispo County, CA: 3.8% Have No Car](cars-per-household-san-luis-obispo-county-ca.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/san-luis-obispo-county-ca>
+- [Cars per Household in Sandia Heights, NM: 2.2% Have No Car](cars-per-household-sandia-heights-nm.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sandia-heights-nm>
+- [Cars per Household in Sanilac County, MI: 5.9% Have No Car](cars-per-household-sanilac-county-mi.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sanilac-county-mi>
+- [Cars per Household in Santa Rita Ranch, TX: 0.0% Have No Car](cars-per-household-santa-rita-ranch-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/santa-rita-ranch-tx>
+- [Cars per Household in Sarpy County, NE: 3.0% Have No Car](cars-per-household-sarpy-county-ne.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sarpy-county-ne>
+- [Cars per Household in Scenic Oaks, TX: 0.0% Have No Car](cars-per-household-scenic-oaks-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/scenic-oaks-tx>
+- [Cars per Household in Schuyler County, MO: 5.9% Have No Car](cars-per-household-schuyler-county-mo.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/schuyler-county-mo>
+- [Cars per Household in Scott County, KS: 3.2% Have No Car](cars-per-household-scott-county-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/scott-county-ks>
+- [Cars per Household in Screven County, GA: 6.4% Have No Car](cars-per-household-screven-county-ga.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/screven-county-ga>
+- [Cars per Household in Security-Widefield, CO: 2.4% Have No Car](cars-per-household-security-widefield-co.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/security-widefield-co>
+- [Cars per Household in Seneca County, NY: 8.8% Have No Car](cars-per-household-seneca-county-ny.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/seneca-county-ny>
+- [Cars per Household in Sevier County, TN: 4.1% Have No Car](cars-per-household-sevier-county-tn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sevier-county-tn>
+- [Cars per Household in Shaker Heights, OH: 7.6% Have No Car](cars-per-household-shaker-heights-oh.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/shaker-heights-oh>
+- [Cars per Household in Shawnee, OK: 5.3% Have No Car](cars-per-household-shawnee-ok.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/shawnee-ok>
+- [Cars per Household in Shelby County, TX: 6.7% Have No Car](cars-per-household-shelby-county-tx.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/shelby-county-tx>
+- [Cars per Household in Sherburne County, MN: 4.2% Have No Car](cars-per-household-sherburne-county-mn.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sherburne-county-mn>
+- [Cars per Household in Sherwood, AR: 2.7% Have No Car](cars-per-household-sherwood-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/sherwood-ar>
+- [Cars per Household in Shoshone County, ID: 4.5% Have No Car](cars-per-household-shoshone-county-id.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/shoshone-county-id>
+- [Cars per Household in Siloam Springs, AR: 2.4% Have No Car](cars-per-household-siloam-springs-ar.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/siloam-springs-ar>
+- [Cars per Household in Simsbury Center, CT: 2.5% Have No Car](cars-per-household-simsbury-center-ct.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/simsbury-center-ct>
+- [Cars per Household in Skagit County, WA: 3.9% Have No Car](cars-per-household-skagit-county-wa.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/skagit-county-wa>
+- [Cars per Household in Smith County, KS: 3.9% Have No Car](cars-per-household-smith-county-ks.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/smith-county-ks>
