@@ -3120,3 +3120,301 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Commute Time in ZIP Code 33578 (Riverview, FL): 9.2% Travel an Hour or More](commute-time-33578.md) — source: <https://www.aptologia.com/us/studies/commute-time/33578>
 - [Commute Time in ZIP Code 34953 (Port Saint Lucie, FL)](commute-time-34953.md) — source: <https://www.aptologia.com/us/studies/commute-time/34953>
 - [Commute Time in ZIP Code 35160 (Talladega, AL): 8.2% Travel an Hour or More](commute-time-35160.md) — source: <https://www.aptologia.com/us/studies/commute-time/35160>
+- [Commute Time in ZIP Code 35404 (Tuscaloosa, AL): 9.9% Travel an Hour or More](commute-time-35404.md) — source: <https://www.aptologia.com/us/studies/commute-time/35404>
+- [Commute Time in ZIP Code 35674 (Tuscumbia, AL): 6.4% Travel an Hour or More](commute-time-35674.md) — source: <https://www.aptologia.com/us/studies/commute-time/35674>
+- [Commute Time in ZIP Code 35950 (Albertville, AL): 9.2% Travel an Hour or More](commute-time-35950.md) — source: <https://www.aptologia.com/us/studies/commute-time/35950>
+- [Commute Time in ZIP Code 36330 (Enterprise, AL): 3.8% Travel an Hour or More](commute-time-36330.md) — source: <https://www.aptologia.com/us/studies/commute-time/36330>
+- [Commute Time in ZIP Code 36609 (Mobile, AL): 7.1% Travel an Hour or More](commute-time-36609.md) — source: <https://www.aptologia.com/us/studies/commute-time/36609>
+- [Commute Time in ZIP Code 37042 (Clarksville, TN): 11.3% Travel an Hour or More](commute-time-37042.md) — source: <https://www.aptologia.com/us/studies/commute-time/37042>
+- [Commute Time in ZIP Code 37115 (Madison, TN): 4.6% Travel an Hour or More](commute-time-37115.md) — source: <https://www.aptologia.com/us/studies/commute-time/37115>
+- [Commute Time in ZIP Code 37211 (Nashville, TN): 5.9% Travel an Hour or More](commute-time-37211.md) — source: <https://www.aptologia.com/us/studies/commute-time/37211>
+- [Commute Time in ZIP Code 37421 (Chattanooga, TN): 2.1% Travel an Hour or More](commute-time-37421.md) — source: <https://www.aptologia.com/us/studies/commute-time/37421>
+- [Commute Time in ZIP Code 37849 (Powell, TN): 4.7% Travel an Hour or More](commute-time-37849.md) — source: <https://www.aptologia.com/us/studies/commute-time/37849>
+- [Commute Time in ZIP Code 38017 (Collierville, TN): 3.7% Travel an Hour or More](commute-time-38017.md) — source: <https://www.aptologia.com/us/studies/commute-time/38017>
+- [Commute Time in ZIP Code 38301 (Jackson, TN): 3.9% Travel an Hour or More](commute-time-38301.md) — source: <https://www.aptologia.com/us/studies/commute-time/38301>
+- [Commute Time in ZIP Code 38654 (Olive Branch, MS): 4.8% Travel an Hour or More](commute-time-38654.md) — source: <https://www.aptologia.com/us/studies/commute-time/38654>
+- [Commute Time in ZIP Code 38901 (Grenada, MS): 6.0% Travel an Hour or More](commute-time-38901.md) — source: <https://www.aptologia.com/us/studies/commute-time/38901>
+- [Commute Time in ZIP Code 39180 (Vicksburg, MS): 6.6% Travel an Hour or More](commute-time-39180.md) — source: <https://www.aptologia.com/us/studies/commute-time/39180>
+- [Commute Time in ZIP Code 39305 (Meridian, MS): 10.0% Travel an Hour or More](commute-time-39305.md) — source: <https://www.aptologia.com/us/studies/commute-time/39305>
+- [Commute Time in ZIP Code 39465 (Petal, MS): 6.8% Travel an Hour or More](commute-time-39465.md) — source: <https://www.aptologia.com/us/studies/commute-time/39465>
+- [Commute Time in ZIP Code 39553 (Gautier, MS): 3.4% Travel an Hour or More](commute-time-39553.md) — source: <https://www.aptologia.com/us/studies/commute-time/39553>
+- [Commute Time in ZIP Code 39773 (West Point, MS): 1.7% Travel an Hour or More](commute-time-39773.md) — source: <https://www.aptologia.com/us/studies/commute-time/39773>
+- [Commute Time in ZIP Code 40211 (Louisville, KY): 4.4% Travel an Hour or More](commute-time-40211.md) — source: <https://www.aptologia.com/us/studies/commute-time/40211>
+- [Commute Time in ZIP Code 40258 (Louisville, KY): 5.5% Travel an Hour or More](commute-time-40258.md) — source: <https://www.aptologia.com/us/studies/commute-time/40258>
+- [Commute Time in ZIP Code 40403 (Berea, KY): 7.3% Travel an Hour or More](commute-time-40403.md) — source: <https://www.aptologia.com/us/studies/commute-time/40403>
+- [Commute Time in ZIP Code 40601 (Frankfort, KY): 4.0% Travel an Hour or More](commute-time-40601.md) — source: <https://www.aptologia.com/us/studies/commute-time/40601>
+- [Commute Time in ZIP Code 41091 (Union, KY): 6.2% Travel an Hour or More](commute-time-41091.md) — source: <https://www.aptologia.com/us/studies/commute-time/41091>
+- [Commute Time in ZIP Code 42141 (Glasgow, KY): 5.3% Travel an Hour or More](commute-time-42141.md) — source: <https://www.aptologia.com/us/studies/commute-time/42141>
+- [Commute Time in ZIP Code 43026 (Hilliard, OH): 2.2% Travel an Hour or More](commute-time-43026.md) — source: <https://www.aptologia.com/us/studies/commute-time/43026>
+- [Commute Time in ZIP Code 43201 (Columbus, OH): 2.2% Travel an Hour or More](commute-time-43201.md) — source: <https://www.aptologia.com/us/studies/commute-time/43201>
+- [Commute Time in ZIP Code 43551 (Perrysburg, OH): 2.2% Travel an Hour or More](commute-time-43551.md) — source: <https://www.aptologia.com/us/studies/commute-time/43551>
+- [Commute Time in ZIP Code 44111 (Cleveland, OH): 2.4% Travel an Hour or More](commute-time-44111.md) — source: <https://www.aptologia.com/us/studies/commute-time/44111>
+- [Commute Time in ZIP Code 44256 (Medina, OH): 4.8% Travel an Hour or More](commute-time-44256.md) — source: <https://www.aptologia.com/us/studies/commute-time/44256>
+- [Commute Time in ZIP Code 45044 (Middletown, OH): 3.0% Travel an Hour or More](commute-time-45044.md) — source: <https://www.aptologia.com/us/studies/commute-time/45044>
+- [Commute Time in ZIP Code 45424 (Dayton, OH): 3.5% Travel an Hour or More](commute-time-45424.md) — source: <https://www.aptologia.com/us/studies/commute-time/45424>
+- [Commute Time in ZIP Code 46077 (Zionsville, IN): 1.5% Travel an Hour or More](commute-time-46077.md) — source: <https://www.aptologia.com/us/studies/commute-time/46077>
+- [Commute Time in ZIP Code 46205 (Indianapolis, IN): 3.9% Travel an Hour or More](commute-time-46205.md) — source: <https://www.aptologia.com/us/studies/commute-time/46205>
+- [Commute Time in ZIP Code 46237 (Indianapolis, IN): 4.9% Travel an Hour or More](commute-time-46237.md) — source: <https://www.aptologia.com/us/studies/commute-time/46237>
+- [Commute Time in ZIP Code 46385 (Valparaiso, IN): 10.2% Travel an Hour or More](commute-time-46385.md) — source: <https://www.aptologia.com/us/studies/commute-time/46385>
+- [Commute Time in ZIP Code 46825 (Fort Wayne, IN): 3.7% Travel an Hour or More](commute-time-46825.md) — source: <https://www.aptologia.com/us/studies/commute-time/46825>
+- [Commute Time in ZIP Code 47374 (Richmond, IN): 5.7% Travel an Hour or More](commute-time-47374.md) — source: <https://www.aptologia.com/us/studies/commute-time/47374>
+- [Commute Time in ZIP Code 47933 (Crawfordsville, IN)](commute-time-47933.md) — source: <https://www.aptologia.com/us/studies/commute-time/47933>
+- [Commute Time in ZIP Code 48104 (Ann Arbor, MI): 3.4% Travel an Hour or More](commute-time-48104.md) — source: <https://www.aptologia.com/us/studies/commute-time/48104>
+- [Commute Time in ZIP Code 48183 (Trenton, MI): 6.8% Travel an Hour or More](commute-time-48183.md) — source: <https://www.aptologia.com/us/studies/commute-time/48183>
+- [Commute Time in ZIP Code 48227 (Detroit, MI): 4.8% Travel an Hour or More](commute-time-48227.md) — source: <https://www.aptologia.com/us/studies/commute-time/48227>
+- [Commute Time in ZIP Code 48439 (Grand Blanc, MI): 13.5% Travel an Hour or More](commute-time-48439.md) — source: <https://www.aptologia.com/us/studies/commute-time/48439>
+- [Commute Time in ZIP Code 49120 (Niles, MI): 3.6% Travel an Hour or More](commute-time-49120.md) — source: <https://www.aptologia.com/us/studies/commute-time/49120>
+- [Commute Time in ZIP Code 49503 (Grand Rapids, MI): 3.3% Travel an Hour or More](commute-time-49503.md) — source: <https://www.aptologia.com/us/studies/commute-time/49503>
+- [Commute Time in ZIP Code 50014 (Ames, IA): 2.4% Travel an Hour or More](commute-time-50014.md) — source: <https://www.aptologia.com/us/studies/commute-time/50014>
+- [Commute Time in ZIP Code 50211 (Norwalk, IA): 3.8% Travel an Hour or More](commute-time-50211.md) — source: <https://www.aptologia.com/us/studies/commute-time/50211>
+- [Commute Time in ZIP Code 50316 (Des Moines, IA): 2.5% Travel an Hour or More](commute-time-50316.md) — source: <https://www.aptologia.com/us/studies/commute-time/50316>
+- [Commute Time in ZIP Code 50701 (Waterloo, IA): 1.6% Travel an Hour or More](commute-time-50701.md) — source: <https://www.aptologia.com/us/studies/commute-time/50701>
+- [Commute Time in ZIP Code 51503 (Council Bluffs, IA)](commute-time-51503.md) — source: <https://www.aptologia.com/us/studies/commute-time/51503>
+- [Commute Time in ZIP Code 52403 (Cedar Rapids, IA): 3.3% Travel an Hour or More](commute-time-52403.md) — source: <https://www.aptologia.com/us/studies/commute-time/52403>
+- [Commute Time in ZIP Code 52761 (Muscatine, IA): 4.7% Travel an Hour or More](commute-time-52761.md) — source: <https://www.aptologia.com/us/studies/commute-time/52761>
+- [Commute Time in ZIP Code 53140 (Kenosha, WI): 5.8% Travel an Hour or More](commute-time-53140.md) — source: <https://www.aptologia.com/us/studies/commute-time/53140>
+- [Commute Time in ZIP Code 53208 (Milwaukee, WI): 3.1% Travel an Hour or More](commute-time-53208.md) — source: <https://www.aptologia.com/us/studies/commute-time/53208>
+- [Commute Time in ZIP Code 53221 (Milwaukee, WI): 5.7% Travel an Hour or More](commute-time-53221.md) — source: <https://www.aptologia.com/us/studies/commute-time/53221>
+- [Commute Time in ZIP Code 53590 (Sun Prairie, WI): 2.3% Travel an Hour or More](commute-time-53590.md) — source: <https://www.aptologia.com/us/studies/commute-time/53590>
+- [Commute Time in ZIP Code 54302 (Green Bay, WI): 5.5% Travel an Hour or More](commute-time-54302.md) — source: <https://www.aptologia.com/us/studies/commute-time/54302>
+- [Commute Time in ZIP Code 54701 (Eau Claire, WI): 3.6% Travel an Hour or More](commute-time-54701.md) — source: <https://www.aptologia.com/us/studies/commute-time/54701>
+- [Commute Time in ZIP Code 54956 (Neenah, WI): 3.5% Travel an Hour or More](commute-time-54956.md) — source: <https://www.aptologia.com/us/studies/commute-time/54956>
+- [Commute Time in ZIP Code 55082 (Stillwater, MN): 3.4% Travel an Hour or More](commute-time-55082.md) — source: <https://www.aptologia.com/us/studies/commute-time/55082>
+- [Commute Time in ZIP Code 55122 (Saint Paul, MN): 2.3% Travel an Hour or More](commute-time-55122.md) — source: <https://www.aptologia.com/us/studies/commute-time/55122>
+- [Commute Time in ZIP Code 55330 (Elk River, MN): 7.6% Travel an Hour or More](commute-time-55330.md) — source: <https://www.aptologia.com/us/studies/commute-time/55330>
+- [Commute Time in ZIP Code 55411 (Minneapolis, MN): 4.4% Travel an Hour or More](commute-time-55411.md) — source: <https://www.aptologia.com/us/studies/commute-time/55411>
+- [Commute Time in ZIP Code 55432 (Minneapolis, MN): 3.1% Travel an Hour or More](commute-time-55432.md) — source: <https://www.aptologia.com/us/studies/commute-time/55432>
+- [Commute Time in ZIP Code 55987 (Winona, MN): 3.7% Travel an Hour or More](commute-time-55987.md) — source: <https://www.aptologia.com/us/studies/commute-time/55987>
+- [Commute Time in ZIP Code 57006 (Brookings, SD): 1.8% Travel an Hour or More](commute-time-57006.md) — source: <https://www.aptologia.com/us/studies/commute-time/57006>
+- [Commute Time in ZIP Code 57042 (Madison, SD): 1.9% Travel an Hour or More](commute-time-57042.md) — source: <https://www.aptologia.com/us/studies/commute-time/57042>
+- [Commute Time in ZIP Code 57107 (Sioux Falls, SD): 1.6% Travel an Hour or More](commute-time-57107.md) — source: <https://www.aptologia.com/us/studies/commute-time/57107>
+- [Commute Time in ZIP Code 57325 (Chamberlain, SD): 2.1% Travel an Hour or More](commute-time-57325.md) — source: <https://www.aptologia.com/us/studies/commute-time/57325>
+- [Commute Time in ZIP Code 57469 (Redfield, SD): 3.1% Travel an Hour or More](commute-time-57469.md) — source: <https://www.aptologia.com/us/studies/commute-time/57469>
+- [Commute Time in ZIP Code 57703 (Rapid City, SD): 6.3% Travel an Hour or More](commute-time-57703.md) — source: <https://www.aptologia.com/us/studies/commute-time/57703>
+- [Commute Time in ZIP Code 57769 (Piedmont, SD): 3.7% Travel an Hour or More](commute-time-57769.md) — source: <https://www.aptologia.com/us/studies/commute-time/57769>
+- [Commute Time in ZIP Code 58053 (Lidgerwood, ND): 9.5% Travel an Hour or More](commute-time-58053.md) — source: <https://www.aptologia.com/us/studies/commute-time/58053>
+- [Commute Time in ZIP Code 58202 (Grand Forks, ND): 1.6% Travel an Hour or More](commute-time-58202.md) — source: <https://www.aptologia.com/us/studies/commute-time/58202>
+- [Commute Time in ZIP Code 58282 (Walhalla, ND): 7.0% Travel an Hour or More](commute-time-58282.md) — source: <https://www.aptologia.com/us/studies/commute-time/58282>
+- [Commute Time in ZIP Code 58421 (Carrington, ND): 2.7% Travel an Hour or More](commute-time-58421.md) — source: <https://www.aptologia.com/us/studies/commute-time/58421>
+- [Commute Time in ZIP Code 58545 (Hazen, ND): 5.2% Travel an Hour or More](commute-time-58545.md) — source: <https://www.aptologia.com/us/studies/commute-time/58545>
+- [Commute Time in ZIP Code 58703 (Minot, ND): 5.1% Travel an Hour or More](commute-time-58703.md) — source: <https://www.aptologia.com/us/studies/commute-time/58703>
+- [Commute Time in ZIP Code 58854 (Watford City, ND)](commute-time-58854.md) — source: <https://www.aptologia.com/us/studies/commute-time/58854>
+- [Commute Time in ZIP Code 59105 (Billings, MT): 2.5% Travel an Hour or More](commute-time-59105.md) — source: <https://www.aptologia.com/us/studies/commute-time/59105>
+- [Commute Time in ZIP Code 59417 (Browning, MT): 1.1% Travel an Hour or More](commute-time-59417.md) — source: <https://www.aptologia.com/us/studies/commute-time/59417>
+- [Commute Time in ZIP Code 59602 (Helena, MT): 4.1% Travel an Hour or More](commute-time-59602.md) — source: <https://www.aptologia.com/us/studies/commute-time/59602>
+- [Commute Time in ZIP Code 59729 (Ennis, MT): 25.0% Travel an Hour or More](commute-time-59729.md) — source: <https://www.aptologia.com/us/studies/commute-time/59729>
+- [Commute Time in ZIP Code 59828 (Corvallis, MT): 13.8% Travel an Hour or More](commute-time-59828.md) — source: <https://www.aptologia.com/us/studies/commute-time/59828>
+- [Commute Time in ZIP Code 59875 (Victor, MT): 3.0% Travel an Hour or More](commute-time-59875.md) — source: <https://www.aptologia.com/us/studies/commute-time/59875>
+- [Commute Time in ZIP Code 60016 (Des Plaines, IL): 12.5% Travel an Hour or More](commute-time-60016.md) — source: <https://www.aptologia.com/us/studies/commute-time/60016>
+- [Commute Time in ZIP Code 60123 (Elgin, IL): 9.2% Travel an Hour or More](commute-time-60123.md) — source: <https://www.aptologia.com/us/studies/commute-time/60123>
+- [Commute Time in ZIP Code 60462 (Orland Park, IL): 17.5% Travel an Hour or More](commute-time-60462.md) — source: <https://www.aptologia.com/us/studies/commute-time/60462>
+- [Commute Time in ZIP Code 60610 (Chicago, IL): 8.0% Travel an Hour or More](commute-time-60610.md) — source: <https://www.aptologia.com/us/studies/commute-time/60610>
+- [Commute Time in ZIP Code 60626 (Chicago, IL): 18.2% Travel an Hour or More](commute-time-60626.md) — source: <https://www.aptologia.com/us/studies/commute-time/60626>
+- [Commute Time in ZIP Code 60644 (Chicago, IL): 17.0% Travel an Hour or More](commute-time-60644.md) — source: <https://www.aptologia.com/us/studies/commute-time/60644>
+- [Commute Time in ZIP Code 61554 (Pekin, IL): 3.5% Travel an Hour or More](commute-time-61554.md) — source: <https://www.aptologia.com/us/studies/commute-time/61554>
+- [Commute Time in ZIP Code 63033 (Florissant, MO): 4.1% Travel an Hour or More](commute-time-63033.md) — source: <https://www.aptologia.com/us/studies/commute-time/63033>
+- [Commute Time in ZIP Code 63128 (Saint Louis, MO): 2.7% Travel an Hour or More](commute-time-63128.md) — source: <https://www.aptologia.com/us/studies/commute-time/63128>
+- [Commute Time in ZIP Code 63379 (Troy, MO): 10.6% Travel an Hour or More](commute-time-63379.md) — source: <https://www.aptologia.com/us/studies/commute-time/63379>
+- [Commute Time in ZIP Code 64068 (Liberty, MO): 4.2% Travel an Hour or More](commute-time-64068.md) — source: <https://www.aptologia.com/us/studies/commute-time/64068>
+- [Commute Time in ZIP Code 64152 (Kansas City, MO): 3.2% Travel an Hour or More](commute-time-64152.md) — source: <https://www.aptologia.com/us/studies/commute-time/64152>
+- [Commute Time in ZIP Code 65251 (Fulton, MO): 4.4% Travel an Hour or More](commute-time-65251.md) — source: <https://www.aptologia.com/us/studies/commute-time/65251>
+- [Commute Time in ZIP Code 65810 (Springfield, MO): 3.4% Travel an Hour or More](commute-time-65810.md) — source: <https://www.aptologia.com/us/studies/commute-time/65810>
+- [Commute Time in ZIP Code 66101 (Kansas City, KS): 1.2% Travel an Hour or More](commute-time-66101.md) — source: <https://www.aptologia.com/us/studies/commute-time/66101>
+- [Commute Time in ZIP Code 66208 (Prairie Village, KS)](commute-time-66208.md) — source: <https://www.aptologia.com/us/studies/commute-time/66208>
+- [Commute Time in ZIP Code 66441 (Junction City, KS)](commute-time-66441.md) — source: <https://www.aptologia.com/us/studies/commute-time/66441>
+- [Commute Time in ZIP Code 67037 (Derby, KS): 3.9% Travel an Hour or More](commute-time-67037.md) — source: <https://www.aptologia.com/us/studies/commute-time/67037>
+- [Commute Time in ZIP Code 67211 (Wichita, KS): 2.3% Travel an Hour or More](commute-time-67211.md) — source: <https://www.aptologia.com/us/studies/commute-time/67211>
+- [Commute Time in ZIP Code 67401 (Salina, KS): 2.8% Travel an Hour or More](commute-time-67401.md) — source: <https://www.aptologia.com/us/studies/commute-time/67401>
+- [Commute Time in ZIP Code 68022 (Elkhorn, NE): 3.0% Travel an Hour or More](commute-time-68022.md) — source: <https://www.aptologia.com/us/studies/commute-time/68022>
+- [Commute Time in ZIP Code 68110 (Omaha, NE): 0.1% Travel an Hour or More](commute-time-68110.md) — source: <https://www.aptologia.com/us/studies/commute-time/68110>
+- [Commute Time in ZIP Code 68130 (Omaha, NE): 2.4% Travel an Hour or More](commute-time-68130.md) — source: <https://www.aptologia.com/us/studies/commute-time/68130>
+- [Commute Time in ZIP Code 68154 (Omaha, NE): 1.3% Travel an Hour or More](commute-time-68154.md) — source: <https://www.aptologia.com/us/studies/commute-time/68154>
+- [Commute Time in ZIP Code 68507 (Lincoln, NE): 2.2% Travel an Hour or More](commute-time-68507.md) — source: <https://www.aptologia.com/us/studies/commute-time/68507>
+- [Commute Time in ZIP Code 68701 (Norfolk, NE): 2.1% Travel an Hour or More](commute-time-68701.md) — source: <https://www.aptologia.com/us/studies/commute-time/68701>
+- [Commute Time in ZIP Code 69162 (Sidney, NE): 0.4% Travel an Hour or More](commute-time-69162.md) — source: <https://www.aptologia.com/us/studies/commute-time/69162>
+- [Commute Time in ZIP Code 70068 (La Place, LA): 11.3% Travel an Hour or More](commute-time-70068.md) — source: <https://www.aptologia.com/us/studies/commute-time/70068>
+- [Commute Time in ZIP Code 70127 (New Orleans, LA): 8.9% Travel an Hour or More](commute-time-70127.md) — source: <https://www.aptologia.com/us/studies/commute-time/70127>
+- [Commute Time in ZIP Code 70458 (Slidell, LA): 11.9% Travel an Hour or More](commute-time-70458.md) — source: <https://www.aptologia.com/us/studies/commute-time/70458>
+- [Commute Time in ZIP Code 70592 (Youngsville, LA): 5.4% Travel an Hour or More](commute-time-70592.md) — source: <https://www.aptologia.com/us/studies/commute-time/70592>
+- [Commute Time in ZIP Code 70791 (Zachary, LA): 5.4% Travel an Hour or More](commute-time-70791.md) — source: <https://www.aptologia.com/us/studies/commute-time/70791>
+- [Commute Time in ZIP Code 71107 (Shreveport, LA): 4.5% Travel an Hour or More](commute-time-71107.md) — source: <https://www.aptologia.com/us/studies/commute-time/71107>
+- [Commute Time in ZIP Code 71457 (Natchitoches, LA): 6.4% Travel an Hour or More](commute-time-71457.md) — source: <https://www.aptologia.com/us/studies/commute-time/71457>
+- [Commute Time in ZIP Code 71913 (Hot Springs National Park, AR)](commute-time-71913.md) — source: <https://www.aptologia.com/us/studies/commute-time/71913>
+- [Commute Time in ZIP Code 72076 (Jacksonville, AR): 2.2% Travel an Hour or More](commute-time-72076.md) — source: <https://www.aptologia.com/us/studies/commute-time/72076>
+- [Commute Time in ZIP Code 72205 (Little Rock, AR): 1.4% Travel an Hour or More](commute-time-72205.md) — source: <https://www.aptologia.com/us/studies/commute-time/72205>
+- [Commute Time in ZIP Code 72401 (Jonesboro, AR): 3.1% Travel an Hour or More](commute-time-72401.md) — source: <https://www.aptologia.com/us/studies/commute-time/72401>
+- [Commute Time in ZIP Code 72712 (Bentonville, AR): 2.6% Travel an Hour or More](commute-time-72712.md) — source: <https://www.aptologia.com/us/studies/commute-time/72712>
+- [Commute Time in ZIP Code 72802 (Russellville, AR): 7.2% Travel an Hour or More](commute-time-72802.md) — source: <https://www.aptologia.com/us/studies/commute-time/72802>
+- [Commute Time in ZIP Code 73012 (Edmond, OK): 2.5% Travel an Hour or More](commute-time-73012.md) — source: <https://www.aptologia.com/us/studies/commute-time/73012>
+- [Commute Time in ZIP Code 73099 (Yukon, OK): 3.3% Travel an Hour or More](commute-time-73099.md) — source: <https://www.aptologia.com/us/studies/commute-time/73099>
+- [Commute Time in ZIP Code 73132 (Oklahoma City, OK)](commute-time-73132.md) — source: <https://www.aptologia.com/us/studies/commute-time/73132>
+- [Commute Time in ZIP Code 73521 (Altus, OK): 1.1% Travel an Hour or More](commute-time-73521.md) — source: <https://www.aptologia.com/us/studies/commute-time/73521>
+- [Commute Time in ZIP Code 74037 (Jenks, OK): 1.1% Travel an Hour or More](commute-time-74037.md) — source: <https://www.aptologia.com/us/studies/commute-time/74037>
+- [Commute Time in ZIP Code 74134 (Tulsa, OK): 3.2% Travel an Hour or More](commute-time-74134.md) — source: <https://www.aptologia.com/us/studies/commute-time/74134>
+- [Commute Time in ZIP Code 74601 (Ponca City, OK): 3.3% Travel an Hour or More](commute-time-74601.md) — source: <https://www.aptologia.com/us/studies/commute-time/74601>
+- [Commute Time in ZIP Code 75068 (Little Elm, TX): 17.0% Travel an Hour or More](commute-time-75068.md) — source: <https://www.aptologia.com/us/studies/commute-time/75068>
+- [Commute Time in ZIP Code 76137 (Fort Worth, TX): 7.8% Travel an Hour or More](commute-time-76137.md) — source: <https://www.aptologia.com/us/studies/commute-time/76137>
+- [Commute Time in ZIP Code 77375 (Tomball, TX): 11.7% Travel an Hour or More](commute-time-77375.md) — source: <https://www.aptologia.com/us/studies/commute-time/77375>
+- [Commute Time in ZIP Code 77479 (Sugar Land, TX): 10.1% Travel an Hour or More](commute-time-77479.md) — source: <https://www.aptologia.com/us/studies/commute-time/77479>
+- [Commute Time in ZIP Code 78249 (San Antonio, TX): 3.9% Travel an Hour or More](commute-time-78249.md) — source: <https://www.aptologia.com/us/studies/commute-time/78249>
+- [Commute Time in ZIP Code 78613 (Cedar Park, TX): 4.6% Travel an Hour or More](commute-time-78613.md) — source: <https://www.aptologia.com/us/studies/commute-time/78613>
+- [Commute Time in ZIP Code 79938 (El Paso, TX): 5.7% Travel an Hour or More](commute-time-79938.md) — source: <https://www.aptologia.com/us/studies/commute-time/79938>
+- [Commute Time in ZIP Code 80021 (Broomfield, CO): 3.9% Travel an Hour or More](commute-time-80021.md) — source: <https://www.aptologia.com/us/studies/commute-time/80021>
+- [Commute Time in ZIP Code 80127 (Littleton, CO): 6.7% Travel an Hour or More](commute-time-80127.md) — source: <https://www.aptologia.com/us/studies/commute-time/80127>
+- [Commute Time in ZIP Code 80221 (Denver, CO): 7.9% Travel an Hour or More](commute-time-80221.md) — source: <https://www.aptologia.com/us/studies/commute-time/80221>
+- [Commute Time in ZIP Code 80401 (Golden, CO): 6.0% Travel an Hour or More](commute-time-80401.md) — source: <https://www.aptologia.com/us/studies/commute-time/80401>
+- [Commute Time in ZIP Code 80601 (Brighton, CO): 10.5% Travel an Hour or More](commute-time-80601.md) — source: <https://www.aptologia.com/us/studies/commute-time/80601>
+- [Commute Time in ZIP Code 80918 (Colorado Springs, CO)](commute-time-80918.md) — source: <https://www.aptologia.com/us/studies/commute-time/80918>
+- [Commute Time in ZIP Code 82053 (Burns, WY): 15.1% Travel an Hour or More](commute-time-82053.md) — source: <https://www.aptologia.com/us/studies/commute-time/82053>
+- [Commute Time in ZIP Code 82414 (Cody, WY): 1.3% Travel an Hour or More](commute-time-82414.md) — source: <https://www.aptologia.com/us/studies/commute-time/82414>
+- [Commute Time in ZIP Code 82636 (Evansville, WY): 8.7% Travel an Hour or More](commute-time-82636.md) — source: <https://www.aptologia.com/us/studies/commute-time/82636>
+- [Commute Time in ZIP Code 82832 (Banner, WY): 0.0% Travel an Hour or More](commute-time-82832.md) — source: <https://www.aptologia.com/us/studies/commute-time/82832>
+- [Commute Time in ZIP Code 83110 (Afton, WY): 3.3% Travel an Hour or More](commute-time-83110.md) — source: <https://www.aptologia.com/us/studies/commute-time/83110>
+- [Commute Time in ZIP Code 83274 (Shelley, ID): 5.2% Travel an Hour or More](commute-time-83274.md) — source: <https://www.aptologia.com/us/studies/commute-time/83274>
+- [Commute Time in ZIP Code 83350 (Rupert, ID): 3.1% Travel an Hour or More](commute-time-83350.md) — source: <https://www.aptologia.com/us/studies/commute-time/83350>
+- [Commute Time in ZIP Code 83501 (Lewiston, ID): 2.5% Travel an Hour or More](commute-time-83501.md) — source: <https://www.aptologia.com/us/studies/commute-time/83501>
+- [Commute Time in ZIP Code 83641 (Melba, ID): 17.8% Travel an Hour or More](commute-time-83641.md) — source: <https://www.aptologia.com/us/studies/commute-time/83641>
+- [Commute Time in ZIP Code 83686 (Nampa, ID): 3.8% Travel an Hour or More](commute-time-83686.md) — source: <https://www.aptologia.com/us/studies/commute-time/83686>
+- [Commute Time in ZIP Code 83801 (Athol, ID): 17.1% Travel an Hour or More](commute-time-83801.md) — source: <https://www.aptologia.com/us/studies/commute-time/83801>
+- [Commute Time in ZIP Code 83869 (Spirit Lake, ID): 7.7% Travel an Hour or More](commute-time-83869.md) — source: <https://www.aptologia.com/us/studies/commute-time/83869>
+- [Commute Time in ZIP Code 84041 (Layton, UT): 4.9% Travel an Hour or More](commute-time-84041.md) — source: <https://www.aptologia.com/us/studies/commute-time/84041>
+- [Commute Time in ZIP Code 84070 (Sandy, UT): 2.9% Travel an Hour or More](commute-time-84070.md) — source: <https://www.aptologia.com/us/studies/commute-time/84070>
+- [Commute Time in ZIP Code 84096 (Herriman, UT): 5.3% Travel an Hour or More](commute-time-84096.md) — source: <https://www.aptologia.com/us/studies/commute-time/84096>
+- [Commute Time in ZIP Code 84116 (Salt Lake City, UT)](commute-time-84116.md) — source: <https://www.aptologia.com/us/studies/commute-time/84116>
+- [Commute Time in ZIP Code 84335 (Smithfield, UT): 4.6% Travel an Hour or More](commute-time-84335.md) — source: <https://www.aptologia.com/us/studies/commute-time/84335>
+- [Commute Time in ZIP Code 84655 (Santaquin, UT): 9.6% Travel an Hour or More](commute-time-84655.md) — source: <https://www.aptologia.com/us/studies/commute-time/84655>
+- [Commute Time in ZIP Code 85017 (Phoenix, AZ): 6.8% Travel an Hour or More](commute-time-85017.md) — source: <https://www.aptologia.com/us/studies/commute-time/85017>
+- [Commute Time in ZIP Code 85044 (Phoenix, AZ): 3.6% Travel an Hour or More](commute-time-85044.md) — source: <https://www.aptologia.com/us/studies/commute-time/85044>
+- [Commute Time in ZIP Code 85204 (Mesa, AZ): 6.2% Travel an Hour or More](commute-time-85204.md) — source: <https://www.aptologia.com/us/studies/commute-time/85204>
+- [Commute Time in ZIP Code 85251 (Scottsdale, AZ): 2.5% Travel an Hour or More](commute-time-85251.md) — source: <https://www.aptologia.com/us/studies/commute-time/85251>
+- [Commute Time in ZIP Code 85301 (Glendale, AZ): 9.0% Travel an Hour or More](commute-time-85301.md) — source: <https://www.aptologia.com/us/studies/commute-time/85301>
+- [Commute Time in ZIP Code 85374 (Surprise, AZ): 13.5% Travel an Hour or More](commute-time-85374.md) — source: <https://www.aptologia.com/us/studies/commute-time/85374>
+- [Commute Time in ZIP Code 85719 (Tucson, AZ): 2.8% Travel an Hour or More](commute-time-85719.md) — source: <https://www.aptologia.com/us/studies/commute-time/85719>
+- [Commute Time in ZIP Code 87047 (Sandia Park, NM): 10.8% Travel an Hour or More](commute-time-87047.md) — source: <https://www.aptologia.com/us/studies/commute-time/87047>
+- [Commute Time in ZIP Code 87111 (Albuquerque, NM): 2.9% Travel an Hour or More](commute-time-87111.md) — source: <https://www.aptologia.com/us/studies/commute-time/87111>
+- [Commute Time in ZIP Code 87313 (Crownpoint, NM): 17.2% Travel an Hour or More](commute-time-87313.md) — source: <https://www.aptologia.com/us/studies/commute-time/87313>
+- [Commute Time in ZIP Code 87506 (Santa Fe, NM): 3.9% Travel an Hour or More](commute-time-87506.md) — source: <https://www.aptologia.com/us/studies/commute-time/87506>
+- [Commute Time in ZIP Code 87901 (Truth Or Consequences, NM)](commute-time-87901.md) — source: <https://www.aptologia.com/us/studies/commute-time/87901>
+- [Commute Time in ZIP Code 88101 (Clovis, NM): 3.6% Travel an Hour or More](commute-time-88101.md) — source: <https://www.aptologia.com/us/studies/commute-time/88101>
+- [Commute Time in ZIP Code 88401 (Tucumcari, NM): 0.9% Travel an Hour or More](commute-time-88401.md) — source: <https://www.aptologia.com/us/studies/commute-time/88401>
+- [Commute Time in ZIP Code 89048 (Pahrump, NV): 21.3% Travel an Hour or More](commute-time-89048.md) — source: <https://www.aptologia.com/us/studies/commute-time/89048>
+- [Commute Time in ZIP Code 89108 (Las Vegas, NV): 4.7% Travel an Hour or More](commute-time-89108.md) — source: <https://www.aptologia.com/us/studies/commute-time/89108>
+- [Commute Time in ZIP Code 89129 (Las Vegas, NV): 5.4% Travel an Hour or More](commute-time-89129.md) — source: <https://www.aptologia.com/us/studies/commute-time/89129>
+- [Commute Time in ZIP Code 89146 (Las Vegas, NV): 2.6% Travel an Hour or More](commute-time-89146.md) — source: <https://www.aptologia.com/us/studies/commute-time/89146>
+- [Commute Time in ZIP Code 89408 (Fernley, NV): 8.3% Travel an Hour or More](commute-time-89408.md) — source: <https://www.aptologia.com/us/studies/commute-time/89408>
+- [Commute Time in ZIP Code 89509 (Reno, NV): 3.2% Travel an Hour or More](commute-time-89509.md) — source: <https://www.aptologia.com/us/studies/commute-time/89509>
+- [Commute Time in ZIP Code 90201 (Bell Gardens, CA)](commute-time-90201.md) — source: <https://www.aptologia.com/us/studies/commute-time/90201>
+- [Commute Time in ZIP Code 91709 (Chino Hills, CA): 19.5% Travel an Hour or More](commute-time-91709.md) — source: <https://www.aptologia.com/us/studies/commute-time/91709>
+- [Commute Time in ZIP Code 92201 (Indio, CA): 5.1% Travel an Hour or More](commute-time-92201.md) — source: <https://www.aptologia.com/us/studies/commute-time/92201>
+- [Commute Time in ZIP Code 92630 (Lake Forest, CA): 6.4% Travel an Hour or More](commute-time-92630.md) — source: <https://www.aptologia.com/us/studies/commute-time/92630>
+- [Commute Time in ZIP Code 93306 (Bakersfield, CA): 6.1% Travel an Hour or More](commute-time-93306.md) — source: <https://www.aptologia.com/us/studies/commute-time/93306>
+- [Commute Time in ZIP Code 94536 (Fremont, CA): 10.5% Travel an Hour or More](commute-time-94536.md) — source: <https://www.aptologia.com/us/studies/commute-time/94536>
+- [Commute Time in ZIP Code 95624 (Elk Grove, CA): 9.1% Travel an Hour or More](commute-time-95624.md) — source: <https://www.aptologia.com/us/studies/commute-time/95624>
+- [Commute Time in ZIP Code 96712 (Haleiwa, HI): 23.5% Travel an Hour or More](commute-time-96712.md) — source: <https://www.aptologia.com/us/studies/commute-time/96712>
+- [Commute Time in ZIP Code 96732 (Kahului, HI): 4.9% Travel an Hour or More](commute-time-96732.md) — source: <https://www.aptologia.com/us/studies/commute-time/96732>
+- [Commute Time in ZIP Code 96750 (Kealakekua, HI): 6.3% Travel an Hour or More](commute-time-96750.md) — source: <https://www.aptologia.com/us/studies/commute-time/96750>
+- [Commute Time in ZIP Code 96771 (Mountain View, HI)](commute-time-96771.md) — source: <https://www.aptologia.com/us/studies/commute-time/96771>
+- [Commute Time in ZIP Code 96790 (Kula, HI): 10.8% Travel an Hour or More](commute-time-96790.md) — source: <https://www.aptologia.com/us/studies/commute-time/96790>
+- [Commute Time in ZIP Code 96818 (Honolulu, HI): 3.1% Travel an Hour or More](commute-time-96818.md) — source: <https://www.aptologia.com/us/studies/commute-time/96818>
+- [Commute Time in ZIP Code 97007 (Beaverton, OR): 5.9% Travel an Hour or More](commute-time-97007.md) — source: <https://www.aptologia.com/us/studies/commute-time/97007>
+- [Commute Time in ZIP Code 97078 (Beaverton, OR): 5.4% Travel an Hour or More](commute-time-97078.md) — source: <https://www.aptologia.com/us/studies/commute-time/97078>
+- [Commute Time in ZIP Code 97209 (Portland, OR): 3.2% Travel an Hour or More](commute-time-97209.md) — source: <https://www.aptologia.com/us/studies/commute-time/97209>
+- [Commute Time in ZIP Code 97229 (Portland, OR): 5.0% Travel an Hour or More](commute-time-97229.md) — source: <https://www.aptologia.com/us/studies/commute-time/97229>
+- [Commute Time in ZIP Code 97317 (Salem, OR): 7.5% Travel an Hour or More](commute-time-97317.md) — source: <https://www.aptologia.com/us/studies/commute-time/97317>
+- [Commute Time in ZIP Code 97471 (Roseburg, OR): 3.6% Travel an Hour or More](commute-time-97471.md) — source: <https://www.aptologia.com/us/studies/commute-time/97471>
+- [Commute Time in ZIP Code 97702 (Bend, OR): 2.4% Travel an Hour or More](commute-time-97702.md) — source: <https://www.aptologia.com/us/studies/commute-time/97702>
+- [Commute Time in ZIP Code 98023 (Federal Way, WA): 15.1% Travel an Hour or More](commute-time-98023.md) — source: <https://www.aptologia.com/us/studies/commute-time/98023>
+- [Commute Time in ZIP Code 98058 (Renton, WA): 10.3% Travel an Hour or More](commute-time-98058.md) — source: <https://www.aptologia.com/us/studies/commute-time/98058>
+- [Commute Time in ZIP Code 98133 (Seattle, WA): 7.3% Travel an Hour or More](commute-time-98133.md) — source: <https://www.aptologia.com/us/studies/commute-time/98133>
+- [Commute Time in ZIP Code 98270 (Marysville, WA): 12.5% Travel an Hour or More](commute-time-98270.md) — source: <https://www.aptologia.com/us/studies/commute-time/98270>
+- [Commute Time in ZIP Code 98502 (Olympia, WA): 6.9% Travel an Hour or More](commute-time-98502.md) — source: <https://www.aptologia.com/us/studies/commute-time/98502>
+- [Commute Time in ZIP Code 98837 (Moses Lake, WA): 5.1% Travel an Hour or More](commute-time-98837.md) — source: <https://www.aptologia.com/us/studies/commute-time/98837>
+- [Commute Time in ZIP Code 99362 (Walla Walla, WA): 2.3% Travel an Hour or More](commute-time-99362.md) — source: <https://www.aptologia.com/us/studies/commute-time/99362>
+- [Commute Time in ZIP Code 99518 (Anchorage, AK): 2.6% Travel an Hour or More](commute-time-99518.md) — source: <https://www.aptologia.com/us/studies/commute-time/99518>
+- [Commute Time in ZIP Code 99612 (King Cove, AK): 1.2% Travel an Hour or More](commute-time-99612.md) — source: <https://www.aptologia.com/us/studies/commute-time/99612>
+- [Commute Time in ZIP Code 99686 (Valdez, AK): 1.4% Travel an Hour or More](commute-time-99686.md) — source: <https://www.aptologia.com/us/studies/commute-time/99686>
+- [Commute Time in ZIP Code 99737 (Delta Junction, AK)](commute-time-99737.md) — source: <https://www.aptologia.com/us/studies/commute-time/99737>
+- [Commute Time in ZIP Code 99921 (Craig, AK): 4.6% Travel an Hour or More](commute-time-99921.md) — source: <https://www.aptologia.com/us/studies/commute-time/99921>
+- [Commute Time in Acton, CA: 37.7% Travel an Hour or More](commute-time-acton-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/acton-ca>
+- [Commute Time in Adams County, IN: 8.8% Travel an Hour or More](commute-time-adams-county-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/adams-county-in>
+- [Commute Time in Adrian, MI: 8.8% Travel an Hour or More](commute-time-adrian-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/adrian-mi>
+- [Commute Time in Akron, OH: 4.2% Travel an Hour or More](commute-time-akron-oh.md) — source: <https://www.aptologia.com/us/studies/commute-time/akron-oh>
+- [Commute Time in Albany, NY: 4.5% Travel an Hour or More](commute-time-albany-ny.md) — source: <https://www.aptologia.com/us/studies/commute-time/albany-ny>
+- [Commute Time in Alexander City, AL: 5.9% Travel an Hour or More](commute-time-alexander-city-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/alexander-city-al>
+- [Commute Time in Allegany County, MD: 7.3% Travel an Hour or More](commute-time-allegany-county-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/allegany-county-md>
+- [Commute Time in Allendale County, SC: 24.0% Travel an Hour or More](commute-time-allendale-county-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/allendale-county-sc>
+- [Commute Time in Altoona, PA: 2.5% Travel an Hour or More](commute-time-altoona-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/altoona-pa>
+- [Commute Time in Ammon, ID: 8.0% Travel an Hour or More](commute-time-ammon-id.md) — source: <https://www.aptologia.com/us/studies/commute-time/ammon-id>
+- [Commute Time in Anderson, IN: 7.2% Travel an Hour or More](commute-time-anderson-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/anderson-in>
+- [Commute Time in Annandale, MN: 13.5% Travel an Hour or More](commute-time-annandale-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/annandale-mn>
+- [Commute Time in Antrim County, MI: 7.9% Travel an Hour or More](commute-time-antrim-county-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/antrim-county-mi>
+- [Commute Time in Arapahoe County, CO: 6.2% Travel an Hour or More](commute-time-arapahoe-county-co.md) — source: <https://www.aptologia.com/us/studies/commute-time/arapahoe-county-co>
+- [Commute Time in Arlington County, VA: 4.7% Travel an Hour or More](commute-time-arlington-county-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/arlington-county-va>
+- [Commute Time in Ashland, KY: 6.0% Travel an Hour or More](commute-time-ashland-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/ashland-ky>
+- [Commute Time in Atascocita, TX: 15.6% Travel an Hour or More](commute-time-atascocita-tx.md) — source: <https://www.aptologia.com/us/studies/commute-time/atascocita-tx>
+- [Commute Time in Atlantic County, NJ: 7.4% Travel an Hour or More](commute-time-atlantic-county-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/atlantic-county-nj>
+- [Commute Time in Auburn, WA: 12.8% Travel an Hour or More](commute-time-auburn-wa.md) — source: <https://www.aptologia.com/us/studies/commute-time/auburn-wa>
+- [Commute Time in Aurora County, SD: 4.3% Travel an Hour or More](commute-time-aurora-county-sd.md) — source: <https://www.aptologia.com/us/studies/commute-time/aurora-county-sd>
+- [Commute Time in Avon, IN: 5.0% Travel an Hour or More](commute-time-avon-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/avon-in>
+- [Commute Time in Baker County, FL: 11.3% Travel an Hour or More](commute-time-baker-county-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/baker-county-fl>
+- [Commute Time in Balm, FL: 23.8% Travel an Hour or More](commute-time-balm-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/balm-fl>
+- [Commute Time in Barbecue, NC: 23.9% Travel an Hour or More](commute-time-barbecue-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/barbecue-nc>
+- [Commute Time in Barnwell, SC: 13.7% Travel an Hour or More](commute-time-barnwell-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/barnwell-sc>
+- [Commute Time in Barton County, KS: 4.5% Travel an Hour or More](commute-time-barton-county-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/barton-county-ks>
+- [Commute Time in Baton Rouge, LA: 4.1% Travel an Hour or More](commute-time-baton-rouge-la.md) — source: <https://www.aptologia.com/us/studies/commute-time/baton-rouge-la>
+- [Commute Time in Bayfield County, WI: 6.8% Travel an Hour or More](commute-time-bayfield-county-wi.md) — source: <https://www.aptologia.com/us/studies/commute-time/bayfield-county-wi>
+- [Commute Time in Beaufort County, SC: 6.4% Travel an Hour or More](commute-time-beaufort-county-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/beaufort-county-sc>
+- [Commute Time in Becker County, MN: 7.0% Travel an Hour or More](commute-time-becker-county-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/becker-county-mn>
+- [Commute Time in Belen, NM: 8.3% Travel an Hour or More](commute-time-belen-nm.md) — source: <https://www.aptologia.com/us/studies/commute-time/belen-nm>
+- [Commute Time in Bellevue, NE: 2.3% Travel an Hour or More](commute-time-bellevue-ne.md) — source: <https://www.aptologia.com/us/studies/commute-time/bellevue-ne>
+- [Commute Time in Benewah County, ID: 10.8% Travel an Hour or More](commute-time-benewah-county-id.md) — source: <https://www.aptologia.com/us/studies/commute-time/benewah-county-id>
+- [Commute Time in Benton County, IA: 4.7% Travel an Hour or More](commute-time-benton-county-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/benton-county-ia>
+- [Commute Time in Berea, SC: 2.8% Travel an Hour or More](commute-time-berea-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/berea-sc>
+- [Commute Time in Berrien County, GA: 3.8% Travel an Hour or More](commute-time-berrien-county-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/berrien-county-ga>
+- [Commute Time in Bethesda, MD: 6.2% Travel an Hour or More](commute-time-bethesda-md.md) — source: <https://www.aptologia.com/us/studies/commute-time/bethesda-md>
+- [Commute Time in Big Lake, AK: 28.6% Travel an Hour or More](commute-time-big-lake-ak.md) — source: <https://www.aptologia.com/us/studies/commute-time/big-lake-ak>
+- [Commute Time in Bismarck, ND: 3.4% Travel an Hour or More](commute-time-bismarck-nd.md) — source: <https://www.aptologia.com/us/studies/commute-time/bismarck-nd>
+- [Commute Time in Bloomfield Hills, MI: 1.4% Travel an Hour or More](commute-time-bloomfield-hills-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/bloomfield-hills-mi>
+- [Commute Time in Bluffdale, UT: 1.8% Travel an Hour or More](commute-time-bluffdale-ut.md) — source: <https://www.aptologia.com/us/studies/commute-time/bluffdale-ut>
+- [Commute Time in Bollinger County, MO: 14.1% Travel an Hour or More](commute-time-bollinger-county-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/bollinger-county-mo>
+- [Commute Time in Boone County, IL: 7.8% Travel an Hour or More](commute-time-boone-county-il.md) — source: <https://www.aptologia.com/us/studies/commute-time/boone-county-il>
+- [Commute Time in Bosque Farms, NM: 4.1% Travel an Hour or More](commute-time-bosque-farms-nm.md) — source: <https://www.aptologia.com/us/studies/commute-time/bosque-farms-nm>
+- [Commute Time in Bourbon County, KS: 7.2% Travel an Hour or More](commute-time-bourbon-county-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/bourbon-county-ks>
+- [Commute Time in Boyle County, KY: 7.1% Travel an Hour or More](commute-time-boyle-county-ky.md) — source: <https://www.aptologia.com/us/studies/commute-time/boyle-county-ky>
+- [Commute Time in Brandon, FL: 7.5% Travel an Hour or More](commute-time-brandon-fl.md) — source: <https://www.aptologia.com/us/studies/commute-time/brandon-fl>
+- [Commute Time in Breckenridge Hills, MO: 13.3% Travel an Hour or More](commute-time-breckenridge-hills-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/breckenridge-hills-mo>
+- [Commute Time in Bridgeton, NJ: 9.8% Travel an Hour or More](commute-time-bridgeton-nj.md) — source: <https://www.aptologia.com/us/studies/commute-time/bridgeton-nj>
+- [Commute Time in Bristol city, VA: 2.1% Travel an Hour or More](commute-time-bristol-city-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/bristol-city-va>
+- [Commute Time in Broken Bow, OK: 12.0% Travel an Hour or More](commute-time-broken-bow-ok.md) — source: <https://www.aptologia.com/us/studies/commute-time/broken-bow-ok>
+- [Commute Time in Brooklyn Center, MN: 2.3% Travel an Hour or More](commute-time-brooklyn-center-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/brooklyn-center-mn>
+- [Commute Time in Brown County, IN: 20.0% Travel an Hour or More](commute-time-brown-county-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/brown-county-in>
+- [Commute Time in Brule County, SD: 3.5% Travel an Hour or More](commute-time-brule-county-sd.md) — source: <https://www.aptologia.com/us/studies/commute-time/brule-county-sd>
+- [Commute Time in Buchanan County, MO: 5.6% Travel an Hour or More](commute-time-buchanan-county-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/buchanan-county-mo>
+- [Commute Time in Buffalo County, NE: 3.8% Travel an Hour or More](commute-time-buffalo-county-ne.md) — source: <https://www.aptologia.com/us/studies/commute-time/buffalo-county-ne>
+- [Commute Time in Buncombe County, NC: 3.3% Travel an Hour or More](commute-time-buncombe-county-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/buncombe-county-nc>
+- [Commute Time in Burlington, IA: 3.4% Travel an Hour or More](commute-time-burlington-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/burlington-ia>
+- [Commute Time in Butler County, IA: 4.1% Travel an Hour or More](commute-time-butler-county-ia.md) — source: <https://www.aptologia.com/us/studies/commute-time/butler-county-ia>
+- [Commute Time in Butte-Silver Bow (balance), MT: 4.2% Travel an Hour or More](commute-time-butte-silver-bow-balance-mt.md) — source: <https://www.aptologia.com/us/studies/commute-time/butte-silver-bow-balance-mt>
+- [Commute Time in Calaveras County, CA: 18.9% Travel an Hour or More](commute-time-calaveras-county-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/calaveras-county-ca>
+- [Commute Time in Calhoun County, AL: 7.6% Travel an Hour or More](commute-time-calhoun-county-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/calhoun-county-al>
+- [Commute Time in Callaway County, MO: 4.8% Travel an Hour or More](commute-time-callaway-county-mo.md) — source: <https://www.aptologia.com/us/studies/commute-time/callaway-county-mo>
+- [Commute Time in Cambridge, MN: 15.1% Travel an Hour or More](commute-time-cambridge-mn.md) — source: <https://www.aptologia.com/us/studies/commute-time/cambridge-mn>
+- [Commute Time in Camp Barrett, VA: 0.6% Travel an Hour or More](commute-time-camp-barrett-va.md) — source: <https://www.aptologia.com/us/studies/commute-time/camp-barrett-va>
+- [Commute Time in Canby, OR: 4.7% Travel an Hour or More](commute-time-canby-or.md) — source: <https://www.aptologia.com/us/studies/commute-time/canby-or>
+- [Commute Time in Canyon Lake, CA: 37.4% Travel an Hour or More](commute-time-canyon-lake-ca.md) — source: <https://www.aptologia.com/us/studies/commute-time/canyon-lake-ca>
+- [Commute Time in Carbondale, CO: 14.4% Travel an Hour or More](commute-time-carbondale-co.md) — source: <https://www.aptologia.com/us/studies/commute-time/carbondale-co>
+- [Commute Time in Carnot-Moon, PA: 10.6% Travel an Hour or More](commute-time-carnot-moon-pa.md) — source: <https://www.aptologia.com/us/studies/commute-time/carnot-moon-pa>
+- [Commute Time in Carroll County, IN: 4.5% Travel an Hour or More](commute-time-carroll-county-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/carroll-county-in>
+- [Commute Time in Carson City, NV: 5.4% Travel an Hour or More](commute-time-carson-city-nv.md) — source: <https://www.aptologia.com/us/studies/commute-time/carson-city-nv>
+- [Commute Time in Carthage, MS: 25.0% Travel an Hour or More](commute-time-carthage-ms.md) — source: <https://www.aptologia.com/us/studies/commute-time/carthage-ms>
+- [Commute Time in Cass County, IN: 7.6% Travel an Hour or More](commute-time-cass-county-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/cass-county-in>
+- [Commute Time in Caswell County, NC: 10.3% Travel an Hour or More](commute-time-caswell-county-nc.md) — source: <https://www.aptologia.com/us/studies/commute-time/caswell-county-nc>
+- [Commute Time in Cave Springs, AR: 2.0% Travel an Hour or More](commute-time-cave-springs-ar.md) — source: <https://www.aptologia.com/us/studies/commute-time/cave-springs-ar>
+- [Commute Time in Cedar Lake, IN: 15.0% Travel an Hour or More](commute-time-cedar-lake-in.md) — source: <https://www.aptologia.com/us/studies/commute-time/cedar-lake-in>
+- [Commute Time in Central Falls, RI: 10.0% Travel an Hour or More](commute-time-central-falls-ri.md) — source: <https://www.aptologia.com/us/studies/commute-time/central-falls-ri>
+- [Commute Time in Chambers County, AL: 5.8% Travel an Hour or More](commute-time-chambers-county-al.md) — source: <https://www.aptologia.com/us/studies/commute-time/chambers-county-al>
+- [Commute Time in Chanute, KS: 1.9% Travel an Hour or More](commute-time-chanute-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/chanute-ks>
+- [Commute Time in Charleston, SC: 5.7% Travel an Hour or More](commute-time-charleston-sc.md) — source: <https://www.aptologia.com/us/studies/commute-time/charleston-sc>
+- [Commute Time in Chatham County, GA: 4.3% Travel an Hour or More](commute-time-chatham-county-ga.md) — source: <https://www.aptologia.com/us/studies/commute-time/chatham-county-ga>
+- [Commute Time in Cheboygan, MI: 15.6% Travel an Hour or More](commute-time-cheboygan-mi.md) — source: <https://www.aptologia.com/us/studies/commute-time/cheboygan-mi>
+- [Commute Time in Cherokee County, KS: 2.4% Travel an Hour or More](commute-time-cherokee-county-ks.md) — source: <https://www.aptologia.com/us/studies/commute-time/cherokee-county-ks>
